@@ -1,0 +1,121 @@
+[
+ {
+  "topico": "Decisão",
+  "afirmacao": "O Copom manteve a Selic em 13,75% ao ano.",
+  "trecho": "O Copom decidiu manter a taxa Selic em 13,75% a.a.",
+  "existe": true,
+  "posicao": 3379
+ },
+ {
+  "topico": "Decisão",
+  "afirmacao": "O Comitê considera a decisão compatível com a convergência da inflação para o redor da meta no horizonte relevante.",
+  "trecho": "entende que essa decisão é compatível com a estratégia de convergência da inflação para o redor da meta ao longo do horizonte relevante",
+  "existe": true,
+  "posicao": 3433
+ },
+ {
+  "topico": "Decisão",
+  "afirmacao": "Os sete membros listados votaram pela decisão.",
+  "trecho": "Votaram por essa decisão os seguintes membros do Comitê: Gabriel Muricca Galípolo (presidente), Ailton de Aquino Santos, Gilneu Francisco Astolfi Vivan, Izabela Moreira Correa, Nilton José Schneider David, Paulo Picchetti, e Rodrigo Alves Teixeira.",
+  "existe": true,
+  "posicao": 4260
+ },
+ {
+  "topico": "Cenário externo",
+  "afirmacao": "O ambiente externo piorou, com conflitos no Oriente Médio pressionando o petróleo e política monetária mais restritiva nas economias avançadas.",
+  "trecho": "O ambiente externo tornou-se mais adverso em função do prolongamento dos conflitos armados no Oriente Médio, com impactos altistas sobre o preço do petróleo e derivados, e da política monetária mais restritiva nas economias avançadas.",
+  "existe": true,
+  "posicao": 0
+ },
+ {
+  "topico": "Cenário externo",
+  "afirmacao": "Esse cenário exige cautela dos países emergentes.",
+  "trecho": "Tal cenário exige cautela por parte de países emergentes em ambiente marcado por elevação da volatilidade de preços de ativos e commodities.",
+  "existe": true,
+  "posicao": 235
+ },
+ {
+  "topico": "Atividade",
+  "afirmacao": "A atividade econômica moderou de forma mais acentuada, sobretudo nos setores mais cíclicos.",
+  "trecho": "o conjunto dos indicadores divulgados desde a última reunião aponta para uma moderação mais acentuada da atividade econômica, principalmente em setores mais cíclicos",
+  "existe": true,
+  "posicao": 408
+ },
+ {
+  "topico": "Atividade",
+  "afirmacao": "O mercado de trabalho segue resiliente, com sinais de desaquecimento na margem.",
+  "trecho": "O mercado de trabalho permanece resiliente, porém apresentando sinais de desaquecimento na margem.",
+  "existe": true,
+  "posicao": 575
+ },
+ {
+  "topico": "Inflação",
+  "afirmacao": "A inflação cheia e a média dos núcleos aceleraram e estão acima do teto da meta.",
+  "trecho": "a inflação cheia e a média das medidas subjacentes aceleraram, situando-se acima do limite superior do intervalo de tolerância da meta",
+  "existe": true,
+  "posicao": 705
+ },
+ {
+  "topico": "Expectativas e projeção",
+  "afirmacao": "As expectativas do Focus para 2026 e 2027 se afastaram mais da meta, para 5,2% e 4,8%.",
+  "trecho": "As expectativas de inflação para 2026 e 2027 apuradas pela pesquisa Focus distanciaram-se adicionalmente em relação à meta desde a última reunião, situando-se em 5,2% e 4,8%, respectivamente.",
+  "existe": true,
+  "posicao": 840
+ },
+ {
+  "topico": "Expectativas e projeção",
+  "afirmacao": "A projeção do Copom para o 2º trimestre de 2028 subiu para 3,5%, com os choques de oferta.",
+  "trecho": "A projeção de inflação do Copom para o segundo trimestre de 2028, atual horizonte relevante de política monetária, elevou-se para 3,5% no cenário de referência (Tabela 1), com a incorporação dos choques de oferta materializados desde a última reunião.",
+  "existe": true,
+  "posicao": 1032
+ },
+ {
+  "topico": "Riscos",
+  "afirmacao": "Os riscos para a inflação estão acima do usual, com assimetria para cima.",
+  "trecho": "Os riscos para a inflação, tanto de alta quanto de baixa, permanecem mais elevados que o usual, com assimetria altista.",
+  "existe": true,
+  "posicao": 1367
+ },
+ {
+  "topico": "Riscos",
+  "afirmacao": "O primeiro risco de alta é a desancoragem prolongada das expectativas.",
+  "trecho": "(i) uma desancoragem das expectativas de inflação por período mais prolongado",
+  "existe": true,
+  "posicao": 1583
+ },
+ {
+  "topico": "Riscos",
+  "afirmacao": "Outro risco de alta é a inflação de serviços mais resiliente, com hiato do produto positivo.",
+  "trecho": "(ii) uma maior resiliência na inflação de serviços do que a projetada em função de um hiato do produto positivo",
+  "existe": true,
+  "posicao": 1879
+ },
+ {
+  "topico": "Riscos",
+  "afirmacao": "O primeiro risco de baixa é uma desaceleração doméstica mais forte que a projetada.",
+  "trecho": "(i) uma eventual desaceleração da atividade econômica doméstica mais acentuada do que a projetada",
+  "existe": true,
+  "posicao": 2470
+ },
+ {
+  "topico": "Sinalização",
+  "afirmacao": "O Comitê acompanha os efeitos da política fiscal doméstica sobre a política monetária e os ativos, o que reforça a cautela.",
+  "trecho": "O Comitê segue acompanhando como os desenvolvimentos da política fiscal doméstica impactam a política monetária e os ativos financeiros, reforçando a postura de cautela em cenário de maior incerteza.",
+  "existe": true,
+  "posicao": 2866
+ },
+ {
+  "topico": "Sinalização",
+  "afirmacao": "O Comitê descreve a Selic como substancialmente contracionista e o cenário como desafiador, pedindo serenidade e cautela.",
+  "trecho": "O contexto atual, caracterizado por taxa Selic substancialmente contracionista, aumento significativo das incertezas em torno do cenário base, expectativas de inflação mais elevadas, e desaceleração da atividade econômica doméstica mais acentuada, apresenta um cenário desafiador para a política monetária, demandando serenidade e cautela na sua condução.",
+  "existe": true,
+  "posicao": 3763
+ },
+ {
+  "topico": "Sinalização",
+  "afirmacao": "O Comitê vai acompanhar o cenário para manter a restrição adequada até a convergência da inflação à meta.",
+  "trecho": "O Comitê seguirá acompanhando a evolução do cenário, para manter a restrição adequada de forma a assegurar a convergência da inflação à meta.",
+  "existe": true,
+  "posicao": 4119
+ }
+]

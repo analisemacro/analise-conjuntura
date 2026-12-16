@@ -1,0 +1,167 @@
+---
+# Título, subtítulo, data e autor vêm de _relatorio.yml, escrito por montar.py
+metadata-files:
+  - _relatorio.yml
+lang: pt-BR
+# as tabelas vêm em HTML e typst prontos: o Quarto não deve reprocessá-las
+html-table-processing: none
+jupyter: python3
+execute:
+  echo: false
+  warning: false
+format:
+  html:
+    toc: true
+    toc-location: left
+    toc-title: "Sumário"
+    embed-resources: true
+    css: assets/relatorio.css
+    include-before-body: assets/logo.html
+    mainfont: "Arial, Helvetica, sans-serif"
+  typst:
+    papersize: a4
+    margin:
+      x: 2cm
+      y: 2.2cm
+    mainfont: "Arial"
+    fontsize: 10.5pt
+    toc: false
+    include-in-header: assets/relatorio.typ
+---
+
+```{python}
+#| output: asis
+import html
+import json
+
+dados = json.load(open("dados.json", encoding="utf-8"))
+
+
+def sinal(celula: str) -> str:
+    """'pos', 'neg' ou '' conforme o número da célula (já formatado com vírgula)."""
+    try:
+        valor = float(celula.replace("−", "-").replace(",", "."))
+    except ValueError:
+        return ""
+    return "pos" if valor > 0 else "neg" if valor < 0 else ""
+
+
+def _classe(t: dict, j: int) -> str:
+    """Classe CSS da coluna: txt (primeira), txtl (texto longo à esquerda) ou num."""
+    alinhar = t.get("alinhar") or ["left"] + ["right"] * (len(t["colunas"]) - 1)
+    if j == 0:
+        return "txt"
+    return "txtl" if alinhar[j] == "left" else "num"
+
+
+def tabela_html(t: dict) -> str:
+    """A tabela em HTML: título, números à direita, sinal em cor, total em negrito, fonte."""
+    cab = "".join(f'<th class="{_classe(t, i)}">{html.escape(c)}</th>'
+                  for i, c in enumerate(t["colunas"]))
+    corpo = []
+    for i, linha in enumerate(t["linhas"]):
+        classes = []
+        if i in t["totais"]:
+            classes.append("total")
+            if i == min(t["totais"]):
+                classes.append("primeiro")
+        celulas = []
+        for j, c in enumerate(linha):
+            cls = [_classe(t, j)]
+            if j > 0 and t["sinal"][j] and i not in t.get("neutras", []):
+                cls.append(sinal(c))
+            celulas.append(f'<td class="{" ".join(x for x in cls if x)}">{html.escape(c)}</td>')
+        corpo.append(f'<tr class="{" ".join(classes)}">{"".join(celulas)}</tr>')
+    return (
+        '<div class="tab-conj">'
+        f'<p class="tab-titulo">{html.escape(t["titulo"])}</p>'
+        f'<table><thead><tr>{cab}</tr></thead><tbody>{"".join(corpo)}</tbody></table>'
+        f'<p class="tab-fonte">Fonte: {html.escape(t["fonte"])}. Elaboração: Análise Macro.</p>'
+        '</div>'
+    )
+
+
+def esc_typst(texto: str) -> str:
+    """Escapa os caracteres que o typst lê como marcação."""
+    for ch in "\\#$*_[]@<>`~":
+        texto = texto.replace(ch, "\\" + ch)
+    return texto
+
+
+def tabela_typst(t: dict) -> str:
+    """A mesma tabela em typst, com as cores definidas em assets/relatorio.typ."""
+    n = len(t["colunas"])
+    alinhamento = ", ".join(t.get("alinhar") or ["left"] + ["right"] * (n - 1))
+    # tabela curta fica inteira numa página; longa (muitas linhas ou células de texto longo,
+    # como citações) quebra, com o cabeçalho repetido
+    longa = len(t["linhas"]) > 15 or any(len(c) > 80 for linha in t["linhas"] for c in linha)
+    quebra = "true" if longa else "false"
+    cab = ", ".join(f"strong[{esc_typst(c)}]" for c in t["colunas"])
+    linhas = []
+    for i, linha in enumerate(t["linhas"]):
+        if t["totais"] and i == min(t["totais"]):
+            linhas.append("table.hline(stroke: 0.8pt + navy),")
+        celulas = []
+        for j, c in enumerate(linha):
+            conteudo = f"[{esc_typst(c)}]"
+            cor = sinal(c) if j > 0 and t["sinal"][j] and i not in t.get("neutras", []) else ""
+            if cor:
+                conteudo = f"text(fill: {'verde' if cor == 'pos' else 'vermelho'}){conteudo}"
+            if i in t["totais"]:
+                conteudo = f"strong({conteudo})"
+            celulas.append(conteudo)
+        linhas.append(", ".join(celulas) + ",")
+    return (
+        f"#block(width: 100%, above: 1.1em, below: 1.3em, breakable: {quebra})[\n"
+        f"  #text(size: 9.5pt, weight: \"bold\", fill: navy)[{esc_typst(t['titulo'])}]\n"
+        "  #v(-0.3em)\n"
+        "  #table(\n"
+        f"    columns: {n}, stroke: none, align: ({alinhamento},), inset: (x: 6pt, y: 4pt),\n"
+        "    table.hline(stroke: 1pt + navy),\n"
+        f"    table.header({cab}),\n"
+        "    table.hline(stroke: 0.6pt + navy),\n"
+        + "".join(f"    {l}\n" for l in linhas) +
+        "    table.hline(stroke: 1pt + navy),\n"
+        "  )\n"
+        "  #v(-0.3em)\n"
+        f"  #text(size: 8pt, fill: cinza)[Fonte: {esc_typst(t['fonte'])}. Elaboração: Análise Macro.]\n"
+        "]"
+    )
+
+
+def tabela(t: dict) -> None:
+    """Imprime a tabela em blocos crus: o Quarto usa o HTML no .html e o typst no .pdf."""
+    print('::: {.content-visible when-format="html"}\n')
+    print("```{=html}\n" + tabela_html(t) + "\n```\n")
+    print(":::\n")
+    print('::: {.content-visible when-format="typst"}\n')
+    print("```{=typst}\n" + tabela_typst(t) + "\n```\n")
+    print(":::\n")
+
+
+# ------------------------------------------------------------ resumo
+print("## Resumo {.unnumbered}\n")
+for ponto in dados["resumo"]:
+    print(f"- {ponto}")
+print()
+if dados.get("tabela_resumo"):
+    tabela(dados["tabela_resumo"])
+
+# ------------------------------------------------------------ uma seção por análise
+for analise in dados["analises"]:
+    print(f"## {analise['titulo']}\n")
+    for png in analise.get("graficos", [analise["grafico"]]):
+        print(f"![]({png}){{width=100%}}\n")
+    print(f"{analise['leitura']}\n")
+    if analise.get("tabela"):
+        tabela(analise["tabela"])
+
+# ------------------------------------------------------------ metodologia e fontes
+print("## Nota metodológica {.unnumbered}\n")
+for item in dados["metodologia"]:
+    print(f"- **{item['analise']}** ({item['tool']}): {item['metodo']}")
+print("\n## Fontes {.unnumbered}\n")
+for fonte in dados["fontes"]:
+    print(f"- {fonte}")
+print(f"\nElaboração: Análise Macro. Dados coletados em {dados['coleta']}.")
+```

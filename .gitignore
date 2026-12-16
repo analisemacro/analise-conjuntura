@@ -1,0 +1,9 @@
+# tudo o que os scripts geram
+saida/
+__pycache__/
+*.pyc
+# configurações pessoais do Claude Code
+.claude/settings.local.json
+# arquivos do Quarto
+.quarto/
+*_files/

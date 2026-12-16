@@ -1,0 +1,1495 @@
+[
+ {
+  "reuniao": 275,
+  "data": "2025-12-10",
+  "selic_decidida": 15.0,
+  "decisao": "manter",
+  "paragrafos_classificados": 18,
+  "preocupados": 1,
+  "tranquilos": 6,
+  "mistos": 3,
+  "saldo": -5,
+  "classificacao": "feita pelo agente (Claude), critério no anexo",
+  "fonte": "Banco Central, site, ata da 275ª reunião do Copom",
+  "paragrafos": [
+   {
+    "paragrafo": 1,
+    "secao": "A) Atualização da conjuntura econômica e do cenário do Copom",
+    "rotulo": 0,
+    "tipo": "neutro",
+    "citacoes_preocupacao": [],
+    "citacoes_tranquilidade": []
+   },
+   {
+    "paragrafo": 2,
+    "secao": "A) Atualização da conjuntura econômica e do cenário do Copom",
+    "rotulo": -1,
+    "tipo": "tranquilo",
+    "citacoes_preocupacao": [],
+    "citacoes_tranquilidade": [
+     "trajetória de moderação no crescimento da atividade econômica"
+    ]
+   },
+   {
+    "paragrafo": 3,
+    "secao": "A) Atualização da conjuntura econômica e do cenário do Copom",
+    "rotulo": -1,
+    "tipo": "tranquilo",
+    "citacoes_preocupacao": [],
+    "citacoes_tranquilidade": [
+     "a inflação cheia e as medidas subjacentes seguiram apresentando algum arrefecimento"
+    ]
+   },
+   {
+    "paragrafo": 4,
+    "secao": "B) Cenários e análise de riscos",
+    "rotulo": 0,
+    "tipo": "neutro",
+    "citacoes_preocupacao": [],
+    "citacoes_tranquilidade": []
+   },
+   {
+    "paragrafo": 5,
+    "secao": "B) Cenários e análise de riscos",
+    "rotulo": -1,
+    "tipo": "tranquilo",
+    "citacoes_preocupacao": [],
+    "citacoes_tranquilidade": [
+     "A atividade econômica doméstica manteve trajetória de moderação no crescimento"
+    ]
+   },
+   {
+    "paragrafo": 6,
+    "secao": "B) Cenários e análise de riscos",
+    "rotulo": -1,
+    "tipo": "tranquilo",
+    "citacoes_preocupacao": [],
+    "citacoes_tranquilidade": [
+     "Mercados mais sensíveis às condições financeiras apresentam maior desaceleração"
+    ]
+   },
+   {
+    "paragrafo": 7,
+    "secao": "B) Cenários e análise de riscos",
+    "rotulo": 0,
+    "tipo": "neutro",
+    "citacoes_preocupacao": [],
+    "citacoes_tranquilidade": []
+   },
+   {
+    "paragrafo": 8,
+    "secao": "B) Cenários e análise de riscos",
+    "rotulo": 0,
+    "tipo": "misto",
+    "citacoes_preocupacao": [
+     "exige-se uma restrição monetária maior e por mais tempo do que outrora seria apropriado"
+    ],
+    "citacoes_tranquilidade": [
+     "seguiram trajetória de declínio"
+    ]
+   },
+   {
+    "paragrafo": 9,
+    "secao": "B) Cenários e análise de riscos",
+    "rotulo": -1,
+    "tipo": "tranquilo",
+    "citacoes_preocupacao": [],
+    "citacoes_tranquilidade": [
+     "As leituras recentes de inflação seguem indicando uma dinâmica melhor do que se previa no início do ano"
+    ]
+   },
+   {
+    "paragrafo": 10,
+    "secao": "B) Cenários e análise de riscos",
+    "rotulo": 0,
+    "tipo": "neutro",
+    "citacoes_preocupacao": [],
+    "citacoes_tranquilidade": []
+   },
+   {
+    "paragrafo": 11,
+    "secao": "B) Cenários e análise de riscos",
+    "rotulo": 0,
+    "tipo": "neutro",
+    "citacoes_preocupacao": [],
+    "citacoes_tranquilidade": []
+   },
+   {
+    "paragrafo": 12,
+    "secao": "B) Cenários e análise de riscos",
+    "rotulo": 0,
+    "tipo": "neutro",
+    "citacoes_preocupacao": [],
+    "citacoes_tranquilidade": []
+   },
+   {
+    "paragrafo": 13,
+    "secao": "C) Discussão sobre a condução da política monetária",
+    "rotulo": 0,
+    "tipo": "neutro",
+    "citacoes_preocupacao": [],
+    "citacoes_tranquilidade": []
+   },
+   {
+    "paragrafo": 14,
+    "secao": "C) Discussão sobre a condução da política monetária",
+    "rotulo": -1,
+    "tipo": "tranquilo",
+    "citacoes_preocupacao": [],
+    "citacoes_tranquilidade": [
+     "destacando o ganho de confiança que vem se acumulando com o processo de desinflação"
+    ]
+   },
+   {
+    "paragrafo": 15,
+    "secao": "C) Discussão sobre a condução da política monetária",
+    "rotulo": 0,
+    "tipo": "misto",
+    "citacoes_preocupacao": [
+     "os vetores inflacionários se mantêm adversos"
+    ],
+    "citacoes_tranquilidade": [
+     "tem contribuído para se observar ganhos desinflacionários"
+    ]
+   },
+   {
+    "paragrafo": 16,
+    "secao": "C) Discussão sobre a condução da política monetária",
+    "rotulo": 0,
+    "tipo": "misto",
+    "citacoes_preocupacao": [
+     "não hesitará em retomar o ciclo de alta se julgar apropriado"
+    ],
+    "citacoes_tranquilidade": [
+     "a diminuição da inflação corrente e a redução nas expectativas de inflação"
+    ]
+   },
+   {
+    "paragrafo": 17,
+    "secao": "D) Decisão de política monetária",
+    "rotulo": 0,
+    "tipo": "neutro",
+    "citacoes_preocupacao": [],
+    "citacoes_tranquilidade": []
+   },
+   {
+    "paragrafo": 18,
+    "secao": "D) Decisão de política monetária",
+    "rotulo": 1,
+    "tipo": "preocupado",
+    "citacoes_preocupacao": [
+     "não hesitará em retomar o ciclo de ajuste caso julgue apropriado"
+    ],
+    "citacoes_tranquilidade": []
+   }
+  ]
+ },
+ {
+  "reuniao": 276,
+  "data": "2026-01-28",
+  "selic_decidida": 15.0,
+  "decisao": "manter",
+  "paragrafos_classificados": 18,
+  "preocupados": 0,
+  "tranquilos": 9,
+  "mistos": 1,
+  "saldo": -9,
+  "classificacao": "feita pelo agente (Claude), critério no anexo",
+  "fonte": "Banco Central, site, ata da 276ª reunião do Copom",
+  "paragrafos": [
+   {
+    "paragrafo": 1,
+    "secao": "A) Atualização da conjuntura econômica e do cenário do Copom",
+    "rotulo": 0,
+    "tipo": "neutro",
+    "citacoes_preocupacao": [],
+    "citacoes_tranquilidade": []
+   },
+   {
+    "paragrafo": 2,
+    "secao": "A) Atualização da conjuntura econômica e do cenário do Copom",
+    "rotulo": -1,
+    "tipo": "tranquilo",
+    "citacoes_preocupacao": [],
+    "citacoes_tranquilidade": [
+     "trajetória de moderação no crescimento da atividade econômica"
+    ]
+   },
+   {
+    "paragrafo": 3,
+    "secao": "A) Atualização da conjuntura econômica e do cenário do Copom",
+    "rotulo": -1,
+    "tipo": "tranquilo",
+    "citacoes_preocupacao": [],
+    "citacoes_tranquilidade": [
+     "a inflação cheia e as medidas subjacentes seguiram apresentando arrefecimento"
+    ]
+   },
+   {
+    "paragrafo": 4,
+    "secao": "B) Cenários e análise de riscos",
+    "rotulo": 0,
+    "tipo": "neutro",
+    "citacoes_preocupacao": [],
+    "citacoes_tranquilidade": []
+   },
+   {
+    "paragrafo": 5,
+    "secao": "B) Cenários e análise de riscos",
+    "rotulo": -1,
+    "tipo": "tranquilo",
+    "citacoes_preocupacao": [],
+    "citacoes_tranquilidade": [
+     "A atividade econômica doméstica manteve trajetória de moderação no crescimento"
+    ]
+   },
+   {
+    "paragrafo": 6,
+    "secao": "B) Cenários e análise de riscos",
+    "rotulo": -1,
+    "tipo": "tranquilo",
+    "citacoes_preocupacao": [],
+    "citacoes_tranquilidade": [
+     "Mercados mais sensíveis às condições financeiras apresentam maior desaceleração"
+    ]
+   },
+   {
+    "paragrafo": 7,
+    "secao": "B) Cenários e análise de riscos",
+    "rotulo": 0,
+    "tipo": "neutro",
+    "citacoes_preocupacao": [],
+    "citacoes_tranquilidade": []
+   },
+   {
+    "paragrafo": 8,
+    "secao": "B) Cenários e análise de riscos",
+    "rotulo": 0,
+    "tipo": "misto",
+    "citacoes_preocupacao": [
+     "exige-se uma restrição monetária maior e por mais tempo do que outrora seria apropriado"
+    ],
+    "citacoes_tranquilidade": [
+     "seguiram trajetória de declínio"
+    ]
+   },
+   {
+    "paragrafo": 9,
+    "secao": "B) Cenários e análise de riscos",
+    "rotulo": -1,
+    "tipo": "tranquilo",
+    "citacoes_preocupacao": [],
+    "citacoes_tranquilidade": [
+     "As leituras recentes indicam um arrefecimento da inflação"
+    ]
+   },
+   {
+    "paragrafo": 10,
+    "secao": "B) Cenários e análise de riscos",
+    "rotulo": 0,
+    "tipo": "neutro",
+    "citacoes_preocupacao": [],
+    "citacoes_tranquilidade": []
+   },
+   {
+    "paragrafo": 11,
+    "secao": "B) Cenários e análise de riscos",
+    "rotulo": 0,
+    "tipo": "neutro",
+    "citacoes_preocupacao": [],
+    "citacoes_tranquilidade": []
+   },
+   {
+    "paragrafo": 12,
+    "secao": "B) Cenários e análise de riscos",
+    "rotulo": 0,
+    "tipo": "neutro",
+    "citacoes_preocupacao": [],
+    "citacoes_tranquilidade": []
+   },
+   {
+    "paragrafo": 13,
+    "secao": "C) Discussão sobre a condução da política monetária",
+    "rotulo": 0,
+    "tipo": "neutro",
+    "citacoes_preocupacao": [],
+    "citacoes_tranquilidade": []
+   },
+   {
+    "paragrafo": 14,
+    "secao": "C) Discussão sobre a condução da política monetária",
+    "rotulo": -1,
+    "tipo": "tranquilo",
+    "citacoes_preocupacao": [],
+    "citacoes_tranquilidade": [
+     "ambiente de melhora do cenário inflacionário corrente e expectativas de inflação menos distantes da meta"
+    ]
+   },
+   {
+    "paragrafo": 15,
+    "secao": "C) Discussão sobre a condução da política monetária",
+    "rotulo": -1,
+    "tipo": "tranquilo",
+    "citacoes_preocupacao": [],
+    "citacoes_tranquilidade": [
+     "o Comitê julgou adequado sinalizar o início de um ciclo de redução da taxa de juros em sua próxima reunião"
+    ]
+   },
+   {
+    "paragrafo": 16,
+    "secao": "C) Discussão sobre a condução da política monetária",
+    "rotulo": -1,
+    "tipo": "tranquilo",
+    "citacoes_preocupacao": [],
+    "citacoes_tranquilidade": [
+     "a magnitude e a duração do ciclo de distensão monetária serão determinadas ao longo do tempo"
+    ]
+   },
+   {
+    "paragrafo": 17,
+    "secao": "D) Decisão de política monetária",
+    "rotulo": 0,
+    "tipo": "neutro",
+    "citacoes_preocupacao": [],
+    "citacoes_tranquilidade": []
+   },
+   {
+    "paragrafo": 18,
+    "secao": "D) Decisão de política monetária",
+    "rotulo": -1,
+    "tipo": "tranquilo",
+    "citacoes_preocupacao": [],
+    "citacoes_tranquilidade": [
+     "O Comitê antevê, em se confirmando o cenário esperado, iniciar a flexibilização da política monetária em sua próxima reunião"
+    ]
+   }
+  ]
+ },
+ {
+  "reuniao": 277,
+  "data": "2026-03-18",
+  "selic_decidida": 14.75,
+  "decisao": "reduzir",
+  "paragrafos_classificados": 17,
+  "preocupados": 1,
+  "tranquilos": 5,
+  "mistos": 0,
+  "saldo": -4,
+  "classificacao": "feita pelo agente (Claude), critério no anexo",
+  "fonte": "Banco Central, site, ata da 277ª reunião do Copom",
+  "paragrafos": [
+   {
+    "paragrafo": 1,
+    "secao": "A) Atualização da conjuntura econômica e do cenário do Copom",
+    "rotulo": 0,
+    "tipo": "neutro",
+    "citacoes_preocupacao": [],
+    "citacoes_tranquilidade": []
+   },
+   {
+    "paragrafo": 2,
+    "secao": "A) Atualização da conjuntura econômica e do cenário do Copom",
+    "rotulo": -1,
+    "tipo": "tranquilo",
+    "citacoes_preocupacao": [],
+    "citacoes_tranquilidade": [
+     "evidenciou a desaceleração esperada da atividade econômica"
+    ]
+   },
+   {
+    "paragrafo": 3,
+    "secao": "A) Atualização da conjuntura econômica e do cenário do Copom",
+    "rotulo": -1,
+    "tipo": "tranquilo",
+    "citacoes_preocupacao": [],
+    "citacoes_tranquilidade": [
+     "a inflação cheia e as medidas subjacentes seguiram apresentando algum arrefecimento"
+    ]
+   },
+   {
+    "paragrafo": 4,
+    "secao": "B) Cenários e análise de riscos",
+    "rotulo": 0,
+    "tipo": "neutro",
+    "citacoes_preocupacao": [],
+    "citacoes_tranquilidade": []
+   },
+   {
+    "paragrafo": 5,
+    "secao": "B) Cenários e análise de riscos",
+    "rotulo": -1,
+    "tipo": "tranquilo",
+    "citacoes_preocupacao": [],
+    "citacoes_tranquilidade": [
+     "A desaceleração do PIB no final de 2025"
+    ]
+   },
+   {
+    "paragrafo": 6,
+    "secao": "B) Cenários e análise de riscos",
+    "rotulo": 0,
+    "tipo": "neutro",
+    "citacoes_preocupacao": [],
+    "citacoes_tranquilidade": []
+   },
+   {
+    "paragrafo": 7,
+    "secao": "B) Cenários e análise de riscos",
+    "rotulo": 0,
+    "tipo": "neutro",
+    "citacoes_preocupacao": [],
+    "citacoes_tranquilidade": []
+   },
+   {
+    "paragrafo": 8,
+    "secao": "B) Cenários e análise de riscos",
+    "rotulo": 0,
+    "tipo": "neutro",
+    "citacoes_preocupacao": [],
+    "citacoes_tranquilidade": []
+   },
+   {
+    "paragrafo": 9,
+    "secao": "B) Cenários e análise de riscos",
+    "rotulo": 1,
+    "tipo": "preocupado",
+    "citacoes_preocupacao": [
+     "subiram após o início dos conflitos no Oriente Médio",
+     "exige-se uma restrição monetária maior e por mais tempo do que outrora seria apropriado"
+    ],
+    "citacoes_tranquilidade": []
+   },
+   {
+    "paragrafo": 10,
+    "secao": "B) Cenários e análise de riscos",
+    "rotulo": -1,
+    "tipo": "tranquilo",
+    "citacoes_preocupacao": [],
+    "citacoes_tranquilidade": [
+     "As leituras recentes até o início dos conflitos indicavam algum arrefecimento da inflação"
+    ]
+   },
+   {
+    "paragrafo": 11,
+    "secao": "B) Cenários e análise de riscos",
+    "rotulo": 0,
+    "tipo": "neutro",
+    "citacoes_preocupacao": [],
+    "citacoes_tranquilidade": []
+   },
+   {
+    "paragrafo": 12,
+    "secao": "B) Cenários e análise de riscos",
+    "rotulo": 0,
+    "tipo": "neutro",
+    "citacoes_preocupacao": [],
+    "citacoes_tranquilidade": []
+   },
+   {
+    "paragrafo": 13,
+    "secao": "B) Cenários e análise de riscos",
+    "rotulo": 0,
+    "tipo": "neutro",
+    "citacoes_preocupacao": [],
+    "citacoes_tranquilidade": []
+   },
+   {
+    "paragrafo": 14,
+    "secao": "C) Discussão sobre a condução da política monetária",
+    "rotulo": 0,
+    "tipo": "neutro",
+    "citacoes_preocupacao": [],
+    "citacoes_tranquilidade": []
+   },
+   {
+    "paragrafo": 15,
+    "secao": "C) Discussão sobre a condução da política monetária",
+    "rotulo": -1,
+    "tipo": "tranquilo",
+    "citacoes_preocupacao": [],
+    "citacoes_tranquilidade": [
+     "concluindo que nesse momento a redução de 0,25% é a mais adequada"
+    ]
+   },
+   {
+    "paragrafo": 16,
+    "secao": "D) Decisão de política monetária",
+    "rotulo": 0,
+    "tipo": "neutro",
+    "citacoes_preocupacao": [],
+    "citacoes_tranquilidade": []
+   },
+   {
+    "paragrafo": 17,
+    "secao": "D) Decisão de política monetária",
+    "rotulo": 0,
+    "tipo": "neutro",
+    "citacoes_preocupacao": [],
+    "citacoes_tranquilidade": []
+   }
+  ]
+ },
+ {
+  "reuniao": 278,
+  "data": "2026-04-29",
+  "selic_decidida": 14.5,
+  "decisao": "reduzir",
+  "paragrafos_classificados": 17,
+  "preocupados": 4,
+  "tranquilos": 3,
+  "mistos": 0,
+  "saldo": 1,
+  "classificacao": "feita pelo agente (Claude), critério no anexo",
+  "fonte": "Banco Central, site, ata da 278ª reunião do Copom",
+  "paragrafos": [
+   {
+    "paragrafo": 1,
+    "secao": "A) Atualização da conjuntura econômica e do cenário do Copom",
+    "rotulo": 0,
+    "tipo": "neutro",
+    "citacoes_preocupacao": [],
+    "citacoes_tranquilidade": []
+   },
+   {
+    "paragrafo": 2,
+    "secao": "A) Atualização da conjuntura econômica e do cenário do Copom",
+    "rotulo": -1,
+    "tipo": "tranquilo",
+    "citacoes_preocupacao": [],
+    "citacoes_tranquilidade": [
+     "trajetória de moderação no crescimento da atividade econômica"
+    ]
+   },
+   {
+    "paragrafo": 3,
+    "secao": "A) Atualização da conjuntura econômica e do cenário do Copom",
+    "rotulo": 1,
+    "tipo": "preocupado",
+    "citacoes_preocupacao": [
+     "a inflação cheia e as medidas subjacentes aceleraram, distanciando-se adicionalmente da meta"
+    ],
+    "citacoes_tranquilidade": []
+   },
+   {
+    "paragrafo": 4,
+    "secao": "B) Cenários e análise de riscos",
+    "rotulo": 0,
+    "tipo": "neutro",
+    "citacoes_preocupacao": [],
+    "citacoes_tranquilidade": []
+   },
+   {
+    "paragrafo": 5,
+    "secao": "B) Cenários e análise de riscos",
+    "rotulo": -1,
+    "tipo": "tranquilo",
+    "citacoes_preocupacao": [],
+    "citacoes_tranquilidade": [
+     "por meio da desaceleração do saldo de crédito"
+    ]
+   },
+   {
+    "paragrafo": 6,
+    "secao": "B) Cenários e análise de riscos",
+    "rotulo": 0,
+    "tipo": "neutro",
+    "citacoes_preocupacao": [],
+    "citacoes_tranquilidade": []
+   },
+   {
+    "paragrafo": 7,
+    "secao": "B) Cenários e análise de riscos",
+    "rotulo": 0,
+    "tipo": "neutro",
+    "citacoes_preocupacao": [],
+    "citacoes_tranquilidade": []
+   },
+   {
+    "paragrafo": 8,
+    "secao": "B) Cenários e análise de riscos",
+    "rotulo": 0,
+    "tipo": "neutro",
+    "citacoes_preocupacao": [],
+    "citacoes_tranquilidade": []
+   },
+   {
+    "paragrafo": 9,
+    "secao": "B) Cenários e análise de riscos",
+    "rotulo": 1,
+    "tipo": "preocupado",
+    "citacoes_preocupacao": [
+     "subiram após o início dos conflitos no Oriente Médio",
+     "ficou evidente uma desancoragem adicional das expectativas de inflação",
+     "exige-se uma restrição monetária maior e por mais tempo do que outrora seria apropriado"
+    ],
+    "citacoes_tranquilidade": []
+   },
+   {
+    "paragrafo": 10,
+    "secao": "B) Cenários e análise de riscos",
+    "rotulo": 1,
+    "tipo": "preocupado",
+    "citacoes_preocupacao": [
+     "situando-se em valores significativamente acima dos inicialmente esperados"
+    ],
+    "citacoes_tranquilidade": []
+   },
+   {
+    "paragrafo": 11,
+    "secao": "B) Cenários e análise de riscos",
+    "rotulo": 0,
+    "tipo": "neutro",
+    "citacoes_preocupacao": [],
+    "citacoes_tranquilidade": []
+   },
+   {
+    "paragrafo": 12,
+    "secao": "B) Cenários e análise de riscos",
+    "rotulo": 0,
+    "tipo": "neutro",
+    "citacoes_preocupacao": [],
+    "citacoes_tranquilidade": []
+   },
+   {
+    "paragrafo": 13,
+    "secao": "B) Cenários e análise de riscos",
+    "rotulo": 1,
+    "tipo": "preocupado",
+    "citacoes_preocupacao": [
+     "sendo o mais evidente a desancoragem adicional das expectativas de inflação para horizontes mais longos"
+    ],
+    "citacoes_tranquilidade": []
+   },
+   {
+    "paragrafo": 14,
+    "secao": "C) Discussão sobre a condução da política monetária",
+    "rotulo": 0,
+    "tipo": "neutro",
+    "citacoes_preocupacao": [],
+    "citacoes_tranquilidade": []
+   },
+   {
+    "paragrafo": 15,
+    "secao": "C) Discussão sobre a condução da política monetária",
+    "rotulo": -1,
+    "tipo": "tranquilo",
+    "citacoes_preocupacao": [],
+    "citacoes_tranquilidade": [
+     "a redução de 0,25p.p. na taxa básica de juros é a mais adequada"
+    ]
+   },
+   {
+    "paragrafo": 16,
+    "secao": "D) Decisão de política monetária",
+    "rotulo": 0,
+    "tipo": "neutro",
+    "citacoes_preocupacao": [],
+    "citacoes_tranquilidade": []
+   },
+   {
+    "paragrafo": 17,
+    "secao": "D) Decisão de política monetária",
+    "rotulo": 0,
+    "tipo": "neutro",
+    "citacoes_preocupacao": [],
+    "citacoes_tranquilidade": []
+   }
+  ]
+ },
+ {
+  "reuniao": 279,
+  "data": "2026-06-17",
+  "selic_decidida": 14.25,
+  "decisao": "reduzir",
+  "paragrafos_classificados": 24,
+  "preocupados": 7,
+  "tranquilos": 2,
+  "mistos": 0,
+  "saldo": 5,
+  "classificacao": "feita pelo agente (Claude), critério no anexo",
+  "fonte": "Banco Central, site, ata da 279ª reunião do Copom",
+  "paragrafos": [
+   {
+    "paragrafo": 1,
+    "secao": "A) Atualização da conjuntura econômica e do cenário do Copom",
+    "rotulo": 0,
+    "tipo": "neutro",
+    "citacoes_preocupacao": [],
+    "citacoes_tranquilidade": []
+   },
+   {
+    "paragrafo": 2,
+    "secao": "A) Atualização da conjuntura econômica e do cenário do Copom",
+    "rotulo": 1,
+    "tipo": "preocupado",
+    "citacoes_preocupacao": [
+     "a inflação cheia e as medidas subjacentes aceleraram, distanciando-se adicionalmente da meta para a inflação, superando seu limite superior na última leitura"
+    ],
+    "citacoes_tranquilidade": []
+   },
+   {
+    "paragrafo": 3,
+    "secao": "A) Atualização da conjuntura econômica e do cenário do Copom",
+    "rotulo": 0,
+    "tipo": "neutro",
+    "citacoes_preocupacao": [],
+    "citacoes_tranquilidade": []
+   },
+   {
+    "paragrafo": 4,
+    "secao": "B) Cenários e análise de riscos",
+    "rotulo": 0,
+    "tipo": "neutro",
+    "citacoes_preocupacao": [],
+    "citacoes_tranquilidade": []
+   },
+   {
+    "paragrafo": 5,
+    "secao": "B) Cenários e análise de riscos",
+    "rotulo": -1,
+    "tipo": "tranquilo",
+    "citacoes_preocupacao": [],
+    "citacoes_tranquilidade": [
+     "por meio da desaceleração do saldo de crédito"
+    ]
+   },
+   {
+    "paragrafo": 6,
+    "secao": "B) Cenários e análise de riscos",
+    "rotulo": 0,
+    "tipo": "neutro",
+    "citacoes_preocupacao": [],
+    "citacoes_tranquilidade": []
+   },
+   {
+    "paragrafo": 7,
+    "secao": "B) Cenários e análise de riscos",
+    "rotulo": 0,
+    "tipo": "neutro",
+    "citacoes_preocupacao": [],
+    "citacoes_tranquilidade": []
+   },
+   {
+    "paragrafo": 8,
+    "secao": "B) Cenários e análise de riscos",
+    "rotulo": 0,
+    "tipo": "neutro",
+    "citacoes_preocupacao": [],
+    "citacoes_tranquilidade": []
+   },
+   {
+    "paragrafo": 9,
+    "secao": "B) Cenários e análise de riscos",
+    "rotulo": 1,
+    "tipo": "preocupado",
+    "citacoes_preocupacao": [
+     "ficou evidente uma desancoragem adicional das expectativas de inflação",
+     "exige-se uma restrição monetária maior e por mais tempo do que outrora seria apropriado"
+    ],
+    "citacoes_tranquilidade": []
+   },
+   {
+    "paragrafo": 10,
+    "secao": "B) Cenários e análise de riscos",
+    "rotulo": 1,
+    "tipo": "preocupado",
+    "citacoes_preocupacao": [
+     "situando-se em valores significativamente acima dos inicialmente esperados"
+    ],
+    "citacoes_tranquilidade": []
+   },
+   {
+    "paragrafo": 11,
+    "secao": "B) Cenários e análise de riscos",
+    "rotulo": 0,
+    "tipo": "neutro",
+    "citacoes_preocupacao": [],
+    "citacoes_tranquilidade": []
+   },
+   {
+    "paragrafo": 12,
+    "secao": "B) Cenários e análise de riscos",
+    "rotulo": 0,
+    "tipo": "neutro",
+    "citacoes_preocupacao": [],
+    "citacoes_tranquilidade": []
+   },
+   {
+    "paragrafo": 13,
+    "secao": "B) Cenários e análise de riscos",
+    "rotulo": 1,
+    "tipo": "preocupado",
+    "citacoes_preocupacao": [
+     "com assimetria altista"
+    ],
+    "citacoes_tranquilidade": []
+   },
+   {
+    "paragrafo": 14,
+    "secao": "C) Discussão sobre a condução da política monetária",
+    "rotulo": 0,
+    "tipo": "neutro",
+    "citacoes_preocupacao": [],
+    "citacoes_tranquilidade": []
+   },
+   {
+    "paragrafo": 15,
+    "secao": "C) Discussão sobre a condução da política monetária",
+    "rotulo": -1,
+    "tipo": "tranquilo",
+    "citacoes_preocupacao": [],
+    "citacoes_tranquilidade": [
+     "propiciou evidências da transmissão da política monetária sobre a desaceleração da atividade econômica"
+    ]
+   },
+   {
+    "paragrafo": 16,
+    "secao": "C) Discussão sobre a condução da política monetária",
+    "rotulo": 1,
+    "tipo": "preocupado",
+    "citacoes_preocupacao": [
+     "foi ressaltado que o cenário havia se deteriorado desde a última decisão"
+    ],
+    "citacoes_tranquilidade": []
+   },
+   {
+    "paragrafo": 17,
+    "secao": "C) Discussão sobre a condução da política monetária",
+    "rotulo": 1,
+    "tipo": "preocupado",
+    "citacoes_preocupacao": [
+     "evidenciando um distanciamento maior da meta"
+    ],
+    "citacoes_tranquilidade": []
+   },
+   {
+    "paragrafo": 18,
+    "secao": "C) Discussão sobre a condução da política monetária",
+    "rotulo": 0,
+    "tipo": "neutro",
+    "citacoes_preocupacao": [],
+    "citacoes_tranquilidade": []
+   },
+   {
+    "paragrafo": 19,
+    "secao": "C) Discussão sobre a condução da política monetária",
+    "rotulo": 0,
+    "tipo": "neutro",
+    "citacoes_preocupacao": [],
+    "citacoes_tranquilidade": []
+   },
+   {
+    "paragrafo": 20,
+    "secao": "C) Discussão sobre a condução da política monetária",
+    "rotulo": 0,
+    "tipo": "neutro",
+    "citacoes_preocupacao": [],
+    "citacoes_tranquilidade": []
+   },
+   {
+    "paragrafo": 21,
+    "secao": "C) Discussão sobre a condução da política monetária",
+    "rotulo": 0,
+    "tipo": "neutro",
+    "citacoes_preocupacao": [],
+    "citacoes_tranquilidade": []
+   },
+   {
+    "paragrafo": 22,
+    "secao": "C) Discussão sobre a condução da política monetária",
+    "rotulo": 1,
+    "tipo": "preocupado",
+    "citacoes_preocupacao": [
+     "com riscos assimétricos na direção altista para os preços"
+    ],
+    "citacoes_tranquilidade": []
+   },
+   {
+    "paragrafo": 23,
+    "secao": "D) Decisão de política monetária",
+    "rotulo": 0,
+    "tipo": "neutro",
+    "citacoes_preocupacao": [],
+    "citacoes_tranquilidade": []
+   },
+   {
+    "paragrafo": 24,
+    "secao": "D) Decisão de política monetária",
+    "rotulo": 0,
+    "tipo": "neutro",
+    "citacoes_preocupacao": [],
+    "citacoes_tranquilidade": []
+   }
+  ]
+ },
+ {
+  "reuniao": 280,
+  "data": "2026-08-05",
+  "selic_decidida": 14.0,
+  "decisao": "reduzir",
+  "paragrafos_classificados": 18,
+  "preocupados": 3,
+  "tranquilos": 4,
+  "mistos": 2,
+  "saldo": -1,
+  "classificacao": "feita pelo agente (Claude), critério no anexo",
+  "fonte": "Banco Central, site, ata da 280ª reunião do Copom",
+  "paragrafos": [
+   {
+    "paragrafo": 1,
+    "secao": "A) Atualização da conjuntura econômica e do cenário do Copom",
+    "rotulo": 0,
+    "tipo": "neutro",
+    "citacoes_preocupacao": [],
+    "citacoes_tranquilidade": []
+   },
+   {
+    "paragrafo": 2,
+    "secao": "A) Atualização da conjuntura econômica e do cenário do Copom",
+    "rotulo": -1,
+    "tipo": "tranquilo",
+    "citacoes_preocupacao": [],
+    "citacoes_tranquilidade": [
+     "a inflação cheia desacelerou",
+     "moderação gradual da atividade econômica"
+    ]
+   },
+   {
+    "paragrafo": 3,
+    "secao": "A) Atualização da conjuntura econômica e do cenário do Copom",
+    "rotulo": 0,
+    "tipo": "neutro",
+    "citacoes_preocupacao": [],
+    "citacoes_tranquilidade": []
+   },
+   {
+    "paragrafo": 4,
+    "secao": "B) Cenários e análise de riscos",
+    "rotulo": 0,
+    "tipo": "neutro",
+    "citacoes_preocupacao": [],
+    "citacoes_tranquilidade": []
+   },
+   {
+    "paragrafo": 5,
+    "secao": "B) Cenários e análise de riscos",
+    "rotulo": -1,
+    "tipo": "tranquilo",
+    "citacoes_preocupacao": [],
+    "citacoes_tranquilidade": [
+     "Indicadores correntes apontam para desaceleração na passagem do primeiro para o segundo trimestre de 2026"
+    ]
+   },
+   {
+    "paragrafo": 6,
+    "secao": "B) Cenários e análise de riscos",
+    "rotulo": -1,
+    "tipo": "tranquilo",
+    "citacoes_preocupacao": [],
+    "citacoes_tranquilidade": [
+     "o crescimento da taxa de ocupação vem apresentando desaceleração"
+    ]
+   },
+   {
+    "paragrafo": 7,
+    "secao": "B) Cenários e análise de riscos",
+    "rotulo": 0,
+    "tipo": "neutro",
+    "citacoes_preocupacao": [],
+    "citacoes_tranquilidade": []
+   },
+   {
+    "paragrafo": 8,
+    "secao": "B) Cenários e análise de riscos",
+    "rotulo": -1,
+    "tipo": "tranquilo",
+    "citacoes_preocupacao": [],
+    "citacoes_tranquilidade": [
+     "A inflação para os consumidores desacelerou nas leituras mais recentes do índice cheio"
+    ]
+   },
+   {
+    "paragrafo": 9,
+    "secao": "B) Cenários e análise de riscos",
+    "rotulo": 1,
+    "tipo": "preocupado",
+    "citacoes_preocupacao": [
+     "exige-se uma restrição monetária maior e por mais tempo do que outrora seria apropriado"
+    ],
+    "citacoes_tranquilidade": []
+   },
+   {
+    "paragrafo": 10,
+    "secao": "B) Cenários e análise de riscos",
+    "rotulo": 0,
+    "tipo": "neutro",
+    "citacoes_preocupacao": [],
+    "citacoes_tranquilidade": []
+   },
+   {
+    "paragrafo": 11,
+    "secao": "B) Cenários e análise de riscos",
+    "rotulo": 0,
+    "tipo": "neutro",
+    "citacoes_preocupacao": [],
+    "citacoes_tranquilidade": []
+   },
+   {
+    "paragrafo": 12,
+    "secao": "B) Cenários e análise de riscos",
+    "rotulo": 1,
+    "tipo": "preocupado",
+    "citacoes_preocupacao": [
+     "com assimetria altista"
+    ],
+    "citacoes_tranquilidade": []
+   },
+   {
+    "paragrafo": 13,
+    "secao": "C) Discussão sobre a condução da política monetária",
+    "rotulo": 0,
+    "tipo": "neutro",
+    "citacoes_preocupacao": [],
+    "citacoes_tranquilidade": []
+   },
+   {
+    "paragrafo": 14,
+    "secao": "C) Discussão sobre a condução da política monetária",
+    "rotulo": 0,
+    "tipo": "misto",
+    "citacoes_preocupacao": [
+     "a inflação permanece pressionada pela demanda"
+    ],
+    "citacoes_tranquilidade": [
+     "as evidências de transmissão da política monetária contracionista para a atividade econômica têm se acumulado gradualmente"
+    ]
+   },
+   {
+    "paragrafo": 15,
+    "secao": "C) Discussão sobre a condução da política monetária",
+    "rotulo": 0,
+    "tipo": "misto",
+    "citacoes_preocupacao": [
+     "reagir com firmeza caso esses efeitos se materializem"
+    ],
+    "citacoes_tranquilidade": [
+     "não deve reagir aos efeitos primários de choques dessa natureza"
+    ]
+   },
+   {
+    "paragrafo": 16,
+    "secao": "C) Discussão sobre a condução da política monetária",
+    "rotulo": 1,
+    "tipo": "preocupado",
+    "citacoes_preocupacao": [
+     "com riscos assimétricos na direção altista para os preços"
+    ],
+    "citacoes_tranquilidade": []
+   },
+   {
+    "paragrafo": 17,
+    "secao": "D) Decisão de política monetária",
+    "rotulo": 0,
+    "tipo": "neutro",
+    "citacoes_preocupacao": [],
+    "citacoes_tranquilidade": []
+   },
+   {
+    "paragrafo": 18,
+    "secao": "D) Decisão de política monetária",
+    "rotulo": 0,
+    "tipo": "neutro",
+    "citacoes_preocupacao": [],
+    "citacoes_tranquilidade": []
+   }
+  ]
+ },
+ {
+  "reuniao": 281,
+  "data": "2026-09-16",
+  "selic_decidida": 13.75,
+  "decisao": "reduzir",
+  "paragrafos_classificados": 19,
+  "preocupados": 3,
+  "tranquilos": 4,
+  "mistos": 3,
+  "saldo": -1,
+  "classificacao": "feita pelo agente (Claude), critério no anexo",
+  "fonte": "Banco Central, site, ata da 281ª reunião do Copom",
+  "paragrafos": [
+   {
+    "paragrafo": 1,
+    "secao": "A) Atualização da conjuntura econômica e do cenário do Copom",
+    "rotulo": 0,
+    "tipo": "neutro",
+    "citacoes_preocupacao": [],
+    "citacoes_tranquilidade": []
+   },
+   {
+    "paragrafo": 2,
+    "secao": "A) Atualização da conjuntura econômica e do cenário do Copom",
+    "rotulo": -1,
+    "tipo": "tranquilo",
+    "citacoes_preocupacao": [],
+    "citacoes_tranquilidade": [
+     "a inflação cheia e a média de medidas subjacentes desaceleraram"
+    ]
+   },
+   {
+    "paragrafo": 3,
+    "secao": "A) Atualização da conjuntura econômica e do cenário do Copom",
+    "rotulo": 0,
+    "tipo": "neutro",
+    "citacoes_preocupacao": [],
+    "citacoes_tranquilidade": []
+   },
+   {
+    "paragrafo": 4,
+    "secao": "B) Cenários e análise de riscos",
+    "rotulo": 0,
+    "tipo": "neutro",
+    "citacoes_preocupacao": [],
+    "citacoes_tranquilidade": []
+   },
+   {
+    "paragrafo": 5,
+    "secao": "B) Cenários e análise de riscos",
+    "rotulo": -1,
+    "tipo": "tranquilo",
+    "citacoes_preocupacao": [],
+    "citacoes_tranquilidade": [
+     "confirmou a desaceleração apontada por outros indicadores"
+    ]
+   },
+   {
+    "paragrafo": 6,
+    "secao": "B) Cenários e análise de riscos",
+    "rotulo": -1,
+    "tipo": "tranquilo",
+    "citacoes_preocupacao": [],
+    "citacoes_tranquilidade": [
+     "consistente com um quadro de desaceleração do crescimento"
+    ]
+   },
+   {
+    "paragrafo": 7,
+    "secao": "B) Cenários e análise de riscos",
+    "rotulo": -1,
+    "tipo": "tranquilo",
+    "citacoes_preocupacao": [],
+    "citacoes_tranquilidade": [
+     "o crescimento da taxa de ocupação vem apresentando desaceleração"
+    ]
+   },
+   {
+    "paragrafo": 8,
+    "secao": "B) Cenários e análise de riscos",
+    "rotulo": 0,
+    "tipo": "neutro",
+    "citacoes_preocupacao": [],
+    "citacoes_tranquilidade": []
+   },
+   {
+    "paragrafo": 9,
+    "secao": "B) Cenários e análise de riscos",
+    "rotulo": 0,
+    "tipo": "misto",
+    "citacoes_preocupacao": [
+     "as variações de preços aos produtores aceleraram"
+    ],
+    "citacoes_tranquilidade": [
+     "As leituras mais recentes apontam para queda da inflação ao consumidor"
+    ]
+   },
+   {
+    "paragrafo": 10,
+    "secao": "B) Cenários e análise de riscos",
+    "rotulo": 1,
+    "tipo": "preocupado",
+    "citacoes_preocupacao": [
+     "exige-se uma restrição monetária maior e por mais tempo do que outrora seria apropriado"
+    ],
+    "citacoes_tranquilidade": []
+   },
+   {
+    "paragrafo": 11,
+    "secao": "B) Cenários e análise de riscos",
+    "rotulo": 0,
+    "tipo": "neutro",
+    "citacoes_preocupacao": [],
+    "citacoes_tranquilidade": []
+   },
+   {
+    "paragrafo": 12,
+    "secao": "B) Cenários e análise de riscos",
+    "rotulo": 0,
+    "tipo": "neutro",
+    "citacoes_preocupacao": [],
+    "citacoes_tranquilidade": []
+   },
+   {
+    "paragrafo": 13,
+    "secao": "B) Cenários e análise de riscos",
+    "rotulo": 1,
+    "tipo": "preocupado",
+    "citacoes_preocupacao": [
+     "com assimetria altista"
+    ],
+    "citacoes_tranquilidade": []
+   },
+   {
+    "paragrafo": 14,
+    "secao": "C) Discussão sobre a condução da política monetária",
+    "rotulo": 0,
+    "tipo": "neutro",
+    "citacoes_preocupacao": [],
+    "citacoes_tranquilidade": []
+   },
+   {
+    "paragrafo": 15,
+    "secao": "C) Discussão sobre a condução da política monetária",
+    "rotulo": 0,
+    "tipo": "misto",
+    "citacoes_preocupacao": [
+     "a inflação permanece pressionada pela demanda"
+    ],
+    "citacoes_tranquilidade": [
+     "as evidências de transmissão da política monetária contracionista para a atividade econômica têm se acumulado gradualmente"
+    ]
+   },
+   {
+    "paragrafo": 16,
+    "secao": "C) Discussão sobre a condução da política monetária",
+    "rotulo": 0,
+    "tipo": "misto",
+    "citacoes_preocupacao": [
+     "reagir com firmeza caso esses efeitos se materializem"
+    ],
+    "citacoes_tranquilidade": [
+     "não deve reagir aos efeitos primários de choques dessa natureza"
+    ]
+   },
+   {
+    "paragrafo": 17,
+    "secao": "C) Discussão sobre a condução da política monetária",
+    "rotulo": 1,
+    "tipo": "preocupado",
+    "citacoes_preocupacao": [
+     "com riscos assimétricos na direção altista para os preços"
+    ],
+    "citacoes_tranquilidade": []
+   },
+   {
+    "paragrafo": 18,
+    "secao": "D) Decisão de política monetária",
+    "rotulo": 0,
+    "tipo": "neutro",
+    "citacoes_preocupacao": [],
+    "citacoes_tranquilidade": []
+   },
+   {
+    "paragrafo": 19,
+    "secao": "D) Decisão de política monetária",
+    "rotulo": 0,
+    "tipo": "neutro",
+    "citacoes_preocupacao": [],
+    "citacoes_tranquilidade": []
+   }
+  ]
+ },
+ {
+  "reuniao": 282,
+  "data": "2026-11-04",
+  "selic_decidida": 13.75,
+  "decisao": "manter",
+  "paragrafos_classificados": 18,
+  "preocupados": 5,
+  "tranquilos": 2,
+  "mistos": 5,
+  "saldo": 3,
+  "classificacao": "feita pelo agente (Claude), critério no anexo",
+  "fonte": "Banco Central, site, ata da 282ª reunião do Copom",
+  "paragrafos": [
+   {
+    "paragrafo": 1,
+    "secao": "A) Atualização da conjuntura econômica e do cenário do Copom",
+    "rotulo": 1,
+    "tipo": "preocupado",
+    "citacoes_preocupacao": [
+     "com impactos altistas sobre o preço do petróleo e derivados"
+    ],
+    "citacoes_tranquilidade": []
+   },
+   {
+    "paragrafo": 2,
+    "secao": "A) Atualização da conjuntura econômica e do cenário do Copom",
+    "rotulo": 0,
+    "tipo": "misto",
+    "citacoes_preocupacao": [
+     "a inflação cheia e a média das medidas subjacentes aceleraram"
+    ],
+    "citacoes_tranquilidade": [
+     "aponta para uma moderação mais acentuada da atividade econômica"
+    ]
+   },
+   {
+    "paragrafo": 3,
+    "secao": "A) Atualização da conjuntura econômica e do cenário do Copom",
+    "rotulo": 1,
+    "tipo": "preocupado",
+    "citacoes_preocupacao": [
+     "distanciaram-se adicionalmente em relação à meta desde a última reunião",
+     "elevou-se para 3,5% no cenário de referência"
+    ],
+    "citacoes_tranquilidade": []
+   },
+   {
+    "paragrafo": 4,
+    "secao": "B) Cenários e análise de riscos",
+    "rotulo": 0,
+    "tipo": "neutro",
+    "citacoes_preocupacao": [],
+    "citacoes_tranquilidade": []
+   },
+   {
+    "paragrafo": 5,
+    "secao": "B) Cenários e análise de riscos",
+    "rotulo": -1,
+    "tipo": "tranquilo",
+    "citacoes_preocupacao": [],
+    "citacoes_tranquilidade": [
+     "a moderação da atividade econômica doméstica, demonstrada pelo resultado do PIB no segundo trimestre de 2026, pode acentuar-se"
+    ]
+   },
+   {
+    "paragrafo": 6,
+    "secao": "B) Cenários e análise de riscos",
+    "rotulo": -1,
+    "tipo": "tranquilo",
+    "citacoes_preocupacao": [],
+    "citacoes_tranquilidade": [
+     "o crescimento da taxa de ocupação vem apresentando desaceleração"
+    ]
+   },
+   {
+    "paragrafo": 7,
+    "secao": "B) Cenários e análise de riscos",
+    "rotulo": 0,
+    "tipo": "neutro",
+    "citacoes_preocupacao": [],
+    "citacoes_tranquilidade": []
+   },
+   {
+    "paragrafo": 8,
+    "secao": "B) Cenários e análise de riscos",
+    "rotulo": 1,
+    "tipo": "preocupado",
+    "citacoes_preocupacao": [
+     "As leituras mais recentes mostraram aceleração da inflação ao consumidor"
+    ],
+    "citacoes_tranquilidade": []
+   },
+   {
+    "paragrafo": 9,
+    "secao": "B) Cenários e análise de riscos",
+    "rotulo": 1,
+    "tipo": "preocupado",
+    "citacoes_preocupacao": [
+     "elevaram-se, permanecendo acima da meta de inflação em todos os horizontes",
+     "exige-se uma restrição monetária maior e por mais tempo do que outrora seria apropriado"
+    ],
+    "citacoes_tranquilidade": []
+   },
+   {
+    "paragrafo": 10,
+    "secao": "B) Cenários e análise de riscos",
+    "rotulo": 0,
+    "tipo": "misto",
+    "citacoes_preocupacao": [
+     "caracterizado por expectativas de inflação mais elevadas"
+    ],
+    "citacoes_tranquilidade": [
+     "sugere a possibilidade de redução do risco de transmissão desses choques para efeitos secundários"
+    ]
+   },
+   {
+    "paragrafo": 11,
+    "secao": "B) Cenários e análise de riscos",
+    "rotulo": 0,
+    "tipo": "neutro",
+    "citacoes_preocupacao": [],
+    "citacoes_tranquilidade": []
+   },
+   {
+    "paragrafo": 12,
+    "secao": "B) Cenários e análise de riscos",
+    "rotulo": 0,
+    "tipo": "neutro",
+    "citacoes_preocupacao": [],
+    "citacoes_tranquilidade": []
+   },
+   {
+    "paragrafo": 13,
+    "secao": "B) Cenários e análise de riscos",
+    "rotulo": 1,
+    "tipo": "preocupado",
+    "citacoes_preocupacao": [
+     "com assimetria altista"
+    ],
+    "citacoes_tranquilidade": []
+   },
+   {
+    "paragrafo": 14,
+    "secao": "C) Discussão sobre a condução da política monetária",
+    "rotulo": 0,
+    "tipo": "neutro",
+    "citacoes_preocupacao": [],
+    "citacoes_tranquilidade": []
+   },
+   {
+    "paragrafo": 15,
+    "secao": "C) Discussão sobre a condução da política monetária",
+    "rotulo": 0,
+    "tipo": "misto",
+    "citacoes_preocupacao": [
+     "a inflação permanece pressionada pela demanda"
+    ],
+    "citacoes_tranquilidade": [
+     "as evidências de transmissão da política monetária contracionista para a atividade econômica têm se acumulado gradualmente"
+    ]
+   },
+   {
+    "paragrafo": 16,
+    "secao": "C) Discussão sobre a condução da política monetária",
+    "rotulo": 0,
+    "tipo": "misto",
+    "citacoes_preocupacao": [
+     "reagir com firmeza caso esses efeitos se materializem"
+    ],
+    "citacoes_tranquilidade": [
+     "não deve reagir aos efeitos primários de choques dessa natureza"
+    ]
+   },
+   {
+    "paragrafo": 17,
+    "secao": "D) Decisão de política monetária",
+    "rotulo": 0,
+    "tipo": "neutro",
+    "citacoes_preocupacao": [],
+    "citacoes_tranquilidade": []
+   },
+   {
+    "paragrafo": 18,
+    "secao": "D) Decisão de política monetária",
+    "rotulo": 0,
+    "tipo": "misto",
+    "citacoes_preocupacao": [
+     "expectativas de inflação mais elevadas"
+    ],
+    "citacoes_tranquilidade": [
+     "desaceleração da atividade econômica doméstica mais acentuada"
+    ]
+   }
+  ]
+ }
+]

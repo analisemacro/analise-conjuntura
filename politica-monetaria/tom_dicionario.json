@@ -1,0 +1,4763 @@
+{
+ "comparacao_com_manual": {
+  "paragrafos_comparados": 149,
+  "concordancia": 0.7181208053691275,
+  "kappa": 0.5096379877762105,
+  "matriz": {
+   "manual -1": {
+    "dicionario -1": 17,
+    "dicionario +0": 9,
+    "dicionario +1": 9
+   },
+   "manual +0": {
+    "dicionario -1": 6,
+    "dicionario +0": 71,
+    "dicionario +1": 13
+   },
+   "manual +1": {
+    "dicionario -1": 0,
+    "dicionario +0": 5,
+    "dicionario +1": 19
+   }
+  }
+ },
+ "atas": [
+  {
+   "reuniao": 275,
+   "H": 19,
+   "D": 9,
+   "indice": 0.35714285714285715,
+   "saldo": 6,
+   "versao": "dicionario-tom-v3 (27/11/2026)",
+   "fonte": "Banco Central, Copom minutes 275 (PDF); dicionário dicionario-tom-v3 (27/11/2026)",
+   "paragrafos": [
+    {
+     "paragrafo": 1,
+     "H": 0,
+     "D": 0,
+     "rotulo": 0,
+     "pares": []
+    },
+    {
+     "paragrafo": 2,
+     "H": 1,
+     "D": 1,
+     "rotulo": 0,
+     "pares": [
+      {
+       "termo": "growth",
+       "grupo": "atividade",
+       "modificador": "moderation",
+       "negacao": false,
+       "sinal": -1,
+       "trecho": "path of moderation on economic growth as observed"
+      },
+      {
+       "termo": "labor",
+       "grupo": "atividade",
+       "modificador": "resilience",
+       "negacao": false,
+       "sinal": 1,
+       "trecho": "while the labor market shows resilience"
+      }
+     ]
+    },
+    {
+     "paragrafo": 3,
+     "H": 2,
+     "D": 0,
+     "rotulo": 1,
+     "pares": [
+      {
+       "termo": "inflation",
+       "grupo": "precos",
+       "modificador": "above",
+       "negacao": false,
+       "sinal": 1,
+       "trecho": "but remained above the inflation target"
+      },
+      {
+       "termo": "inflation",
+       "grupo": "precos",
+       "modificador": "above",
+       "negacao": false,
+       "sinal": 1,
+       "trecho": "survey remained above the inflation target and"
+      }
+     ]
+    },
+    {
+     "paragrafo": 4,
+     "H": 1,
+     "D": 0,
+     "rotulo": 1,
+     "pares": [
+      {
+       "termo": "risks",
+       "grupo": "riscos",
+       "modificador": "persist",
+       "negacao": false,
+       "sinal": 1,
+       "trecho": "many latent risks persist the international"
+      }
+     ]
+    },
+    {
+     "paragrafo": 5,
+     "H": 1,
+     "D": 4,
+     "rotulo": -1,
+     "pares": [
+      {
+       "termo": "growth",
+       "grupo": "atividade",
+       "modificador": "moderate",
+       "negacao": false,
+       "sinal": -1,
+       "trecho": "trajectory of moderate growth as anticipated"
+      },
+      {
+       "termo": "growth",
+       "grupo": "atividade",
+       "modificador": "moderate",
+       "negacao": false,
+       "sinal": -1,
+       "trecho": "to indicate moderate growth and pointed"
+      },
+      {
+       "termo": "consumption",
+       "grupo": "atividade",
+       "modificador": "slowdown",
+       "negacao": false,
+       "sinal": -1,
+       "trecho": "to a slowdown in household consumption growth which"
+      },
+      {
+       "termo": "growth",
+       "grupo": "atividade",
+       "modificador": "strong",
+       "negacao": false,
+       "sinal": 1,
+       "trecho": "household consumption growth which had been strong due to"
+      },
+      {
+       "termo": "demand",
+       "grupo": "atividade",
+       "modificador": "slowdown",
+       "negacao": false,
+       "sinal": -1,
+       "trecho": "the aggregate demand slowdown is an"
+      }
+     ]
+    },
+    {
+     "paragrafo": 6,
+     "H": 1,
+     "D": 0,
+     "rotulo": 1,
+     "pares": [
+      {
+       "termo": "labor",
+       "grupo": "atividade",
+       "modificador": "heating",
+       "negacao": false,
+       "sinal": 1,
+       "trecho": "situation of labor market heating and its"
+      }
+     ]
+    },
+    {
+     "paragrafo": 7,
+     "H": 0,
+     "D": 0,
+     "rotulo": 0,
+     "pares": []
+    },
+    {
+     "paragrafo": 8,
+     "H": 4,
+     "D": 1,
+     "rotulo": 1,
+     "pares": [
+      {
+       "termo": "inflation",
+       "grupo": "precos",
+       "modificador": "above",
+       "negacao": false,
+       "sinal": 1,
+       "trecho": "but remain above the inflation target in"
+      },
+      {
+       "termo": "activity",
+       "grupo": "atividade",
+       "modificador": "higher",
+       "negacao": false,
+       "sinal": 1,
+       "trecho": "of economic activity over time is higher in environments"
+      },
+      {
+       "termo": "expectations",
+       "grupo": "precos",
+       "modificador": "deanchored",
+       "negacao": false,
+       "sinal": 1,
+       "trecho": "environments with deanchored expectations"
+      },
+      {
+       "termo": "cost",
+       "grupo": "precos",
+       "modificador": "lower",
+       "negacao": false,
+       "sinal": -1,
+       "trecho": "at a lower cost"
+      },
+      {
+       "termo": "expectations",
+       "grupo": "precos",
+       "modificador": "deanchored",
+       "negacao": false,
+       "sinal": 1,
+       "trecho": "environment of deanchored expectations as currently"
+      }
+     ]
+    },
+    {
+     "paragrafo": 9,
+     "H": 2,
+     "D": 0,
+     "rotulo": 1,
+     "pares": [
+      {
+       "termo": "labor",
+       "grupo": "atividade",
+       "modificador": "resilient",
+       "negacao": false,
+       "sinal": 1,
+       "trecho": "albeit more resilient responding to a labor market that"
+      },
+      {
+       "termo": "inflation",
+       "grupo": "precos",
+       "modificador": "persists",
+       "negacao": false,
+       "sinal": 1,
+       "trecho": "the interpretation persists that inflation is being"
+      }
+     ]
+    },
+    {
+     "paragrafo": 10,
+     "H": 0,
+     "D": 0,
+     "rotulo": 0,
+     "pares": []
+    },
+    {
+     "paragrafo": 11,
+     "H": 0,
+     "D": 0,
+     "rotulo": 0,
+     "pares": []
+    },
+    {
+     "paragrafo": 12,
+     "H": 3,
+     "D": 0,
+     "rotulo": 1,
+     "pares": [
+      {
+       "termo": "inflation",
+       "grupo": "precos",
+       "modificador": "higher-than-usual",
+       "negacao": false,
+       "sinal": 1,
+       "trecho": "to present higher-than-usual inflation risks to"
+      },
+      {
+       "termo": "risks",
+       "grupo": "riscos",
+       "modificador": "upside",
+       "negacao": false,
+       "sinal": 1,
+       "trecho": "among the upside risks for the"
+      },
+      {
+       "termo": "inflation",
+       "grupo": "precos",
+       "modificador": "deanchoring",
+       "negacao": false,
+       "sinal": 1,
+       "trecho": "period of deanchoring of inflation expectations"
+      }
+     ]
+    },
+    {
+     "paragrafo": 13,
+     "H": 0,
+     "D": 0,
+     "rotulo": 0,
+     "pares": []
+    },
+    {
+     "paragrafo": 14,
+     "H": 2,
+     "D": 0,
+     "rotulo": 1,
+     "pares": [
+      {
+       "termo": "rate",
+       "grupo": "juros",
+       "modificador": "increase",
+       "negacao": false,
+       "sinal": 1,
+       "trecho": "the firm increase in the policy rate to counteract"
+      },
+      {
+       "termo": "inflation",
+       "grupo": "precos",
+       "modificador": "deterioration",
+       "negacao": false,
+       "sinal": 1,
+       "trecho": "counteract a deterioration in the inflation scenario"
+      }
+     ]
+    },
+    {
+     "paragrafo": 15,
+     "H": 1,
+     "D": 0,
+     "rotulo": 1,
+     "pares": [
+      {
+       "termo": "expectations",
+       "grupo": "precos",
+       "modificador": "deanchored",
+       "negacao": false,
+       "sinal": 1,
+       "trecho": "inflation expectations which remain deanchored and are"
+      }
+     ]
+    },
+    {
+     "paragrafo": 16,
+     "H": 1,
+     "D": 3,
+     "rotulo": -1,
+     "pares": [
+      {
+       "termo": "activity",
+       "grupo": "atividade",
+       "modificador": "moderation",
+       "negacao": false,
+       "sinal": -1,
+       "trecho": "gradual ongoing activity moderation the decline"
+      },
+      {
+       "termo": "activity",
+       "grupo": "atividade",
+       "modificador": "decline",
+       "negacao": false,
+       "sinal": -1,
+       "trecho": "gradual ongoing activity moderation the decline in current"
+      },
+      {
+       "termo": "inflation",
+       "grupo": "precos",
+       "modificador": "reduction",
+       "negacao": false,
+       "sinal": -1,
+       "trecho": "and the reduction in inflation expectations persist"
+      },
+      {
+       "termo": "expectations",
+       "grupo": "precos",
+       "modificador": "persist",
+       "negacao": false,
+       "sinal": 1,
+       "trecho": "in inflation expectations persist"
+      }
+     ]
+    },
+    {
+     "paragrafo": 17,
+     "H": 0,
+     "D": 0,
+     "rotulo": 0,
+     "pares": []
+    },
+    {
+     "paragrafo": 18,
+     "H": 0,
+     "D": 0,
+     "rotulo": 0,
+     "pares": []
+    }
+   ],
+   "saldo_manual": -5,
+   "novo": {
+    "H": 16,
+    "D": 9,
+    "indice": 0.28,
+    "saldo": 6,
+    "paragrafos": [
+     {
+      "paragrafo": 1,
+      "H": 0,
+      "D": 0,
+      "rotulo": 0,
+      "pares": []
+     },
+     {
+      "paragrafo": 2,
+      "H": 1,
+      "D": 1,
+      "rotulo": 0,
+      "pares": [
+       {
+        "termo": "growth",
+        "grupo": "atividade",
+        "modificador": "moderation",
+        "negacao": false,
+        "sinal": -1,
+        "trecho": "path of moderation on economic growth as observed"
+       },
+       {
+        "termo": "labor",
+        "grupo": "atividade",
+        "modificador": "resilience",
+        "negacao": false,
+        "sinal": 1,
+        "trecho": "while the labor market shows resilience"
+       }
+      ]
+     },
+     {
+      "paragrafo": 3,
+      "H": 2,
+      "D": 0,
+      "rotulo": 1,
+      "pares": [
+       {
+        "termo": "inflation",
+        "grupo": "precos",
+        "modificador": "above",
+        "negacao": false,
+        "sinal": 1,
+        "trecho": "but remained above the inflation target"
+       },
+       {
+        "termo": "inflation",
+        "grupo": "precos",
+        "modificador": "above",
+        "negacao": false,
+        "sinal": 1,
+        "trecho": "survey remained above the inflation target and"
+       }
+      ]
+     },
+     {
+      "paragrafo": 4,
+      "H": 1,
+      "D": 0,
+      "rotulo": 1,
+      "pares": [
+       {
+        "termo": "risks",
+        "grupo": "riscos",
+        "modificador": "persist",
+        "negacao": false,
+        "sinal": 1,
+        "trecho": "many latent risks persist the international"
+       }
+      ]
+     },
+     {
+      "paragrafo": 5,
+      "H": 1,
+      "D": 4,
+      "rotulo": -1,
+      "pares": [
+       {
+        "termo": "growth",
+        "grupo": "atividade",
+        "modificador": "moderate",
+        "negacao": false,
+        "sinal": -1,
+        "trecho": "trajectory of moderate growth as anticipated"
+       },
+       {
+        "termo": "growth",
+        "grupo": "atividade",
+        "modificador": "moderate",
+        "negacao": false,
+        "sinal": -1,
+        "trecho": "to indicate moderate growth and pointed"
+       },
+       {
+        "termo": "consumption",
+        "grupo": "atividade",
+        "modificador": "slowdown",
+        "negacao": false,
+        "sinal": -1,
+        "trecho": "to a slowdown in household consumption growth which"
+       },
+       {
+        "termo": "growth",
+        "grupo": "atividade",
+        "modificador": "strong",
+        "negacao": false,
+        "sinal": 1,
+        "trecho": "household consumption growth which had been strong due to"
+       },
+       {
+        "termo": "demand",
+        "grupo": "atividade",
+        "modificador": "slowdown",
+        "negacao": false,
+        "sinal": -1,
+        "trecho": "the aggregate demand slowdown is an"
+       }
+      ]
+     },
+     {
+      "paragrafo": 6,
+      "H": 1,
+      "D": 0,
+      "rotulo": 1,
+      "pares": [
+       {
+        "termo": "labor",
+        "grupo": "atividade",
+        "modificador": "heating",
+        "negacao": false,
+        "sinal": 1,
+        "trecho": "situation of labor market heating and its"
+       }
+      ]
+     },
+     {
+      "paragrafo": 7,
+      "H": 0,
+      "D": 0,
+      "rotulo": 0,
+      "pares": []
+     },
+     {
+      "paragrafo": 8,
+      "H": 3,
+      "D": 1,
+      "rotulo": 1,
+      "pares": [
+       {
+        "termo": "activity",
+        "grupo": "atividade",
+        "modificador": "higher",
+        "negacao": false,
+        "sinal": 1,
+        "trecho": "of economic activity over time is higher in environments"
+       },
+       {
+        "termo": "expectations",
+        "grupo": "precos",
+        "modificador": "deanchored",
+        "negacao": false,
+        "sinal": 1,
+        "trecho": "environments with deanchored expectations"
+       },
+       {
+        "termo": "cost",
+        "grupo": "precos",
+        "modificador": "lower",
+        "negacao": false,
+        "sinal": -1,
+        "trecho": "at a lower cost"
+       },
+       {
+        "termo": "expectations",
+        "grupo": "precos",
+        "modificador": "deanchored",
+        "negacao": false,
+        "sinal": 1,
+        "trecho": "environment of deanchored expectations as currently"
+       }
+      ]
+     },
+     {
+      "paragrafo": 9,
+      "H": 2,
+      "D": 0,
+      "rotulo": 1,
+      "pares": [
+       {
+        "termo": "labor",
+        "grupo": "atividade",
+        "modificador": "resilient",
+        "negacao": false,
+        "sinal": 1,
+        "trecho": "albeit more resilient responding to a labor market that"
+       },
+       {
+        "termo": "inflation",
+        "grupo": "precos",
+        "modificador": "persists",
+        "negacao": false,
+        "sinal": 1,
+        "trecho": "the interpretation persists that inflation is being"
+       }
+      ]
+     },
+     {
+      "paragrafo": 10,
+      "H": 0,
+      "D": 0,
+      "rotulo": 0,
+      "pares": []
+     },
+     {
+      "paragrafo": 11,
+      "H": 0,
+      "D": 0,
+      "rotulo": 0,
+      "pares": []
+     },
+     {
+      "paragrafo": 12,
+      "H": 1,
+      "D": 0,
+      "rotulo": 1,
+      "pares": [
+       {
+        "termo": "inflation",
+        "grupo": "precos",
+        "modificador": "higher-than-usual",
+        "negacao": false,
+        "sinal": 1,
+        "trecho": "to present higher-than-usual inflation risks to"
+       }
+      ]
+     },
+     {
+      "paragrafo": 13,
+      "H": 0,
+      "D": 0,
+      "rotulo": 0,
+      "pares": []
+     },
+     {
+      "paragrafo": 14,
+      "H": 2,
+      "D": 0,
+      "rotulo": 1,
+      "pares": [
+       {
+        "termo": "rate",
+        "grupo": "juros",
+        "modificador": "increase",
+        "negacao": false,
+        "sinal": 1,
+        "trecho": "the firm increase in the policy rate to counteract"
+       },
+       {
+        "termo": "inflation",
+        "grupo": "precos",
+        "modificador": "deterioration",
+        "negacao": false,
+        "sinal": 1,
+        "trecho": "counteract a deterioration in the inflation scenario"
+       }
+      ]
+     },
+     {
+      "paragrafo": 15,
+      "H": 1,
+      "D": 0,
+      "rotulo": 1,
+      "pares": [
+       {
+        "termo": "expectations",
+        "grupo": "precos",
+        "modificador": "deanchored",
+        "negacao": false,
+        "sinal": 1,
+        "trecho": "inflation expectations which remain deanchored and are"
+       }
+      ]
+     },
+     {
+      "paragrafo": 16,
+      "H": 1,
+      "D": 3,
+      "rotulo": -1,
+      "pares": [
+       {
+        "termo": "activity",
+        "grupo": "atividade",
+        "modificador": "moderation",
+        "negacao": false,
+        "sinal": -1,
+        "trecho": "gradual ongoing activity moderation the decline"
+       },
+       {
+        "termo": "activity",
+        "grupo": "atividade",
+        "modificador": "decline",
+        "negacao": false,
+        "sinal": -1,
+        "trecho": "gradual ongoing activity moderation the decline in current"
+       },
+       {
+        "termo": "inflation",
+        "grupo": "precos",
+        "modificador": "reduction",
+        "negacao": false,
+        "sinal": -1,
+        "trecho": "and the reduction in inflation expectations persist"
+       },
+       {
+        "termo": "expectations",
+        "grupo": "precos",
+        "modificador": "persist",
+        "negacao": false,
+        "sinal": 1,
+        "trecho": "in inflation expectations persist"
+       }
+      ]
+     },
+     {
+      "paragrafo": 17,
+      "H": 0,
+      "D": 0,
+      "rotulo": 0,
+      "pares": []
+     },
+     {
+      "paragrafo": 18,
+      "H": 0,
+      "D": 0,
+      "rotulo": 0,
+      "pares": []
+     }
+    ]
+   }
+  },
+  {
+   "reuniao": 276,
+   "H": 12,
+   "D": 8,
+   "indice": 0.2,
+   "saldo": 1,
+   "versao": "dicionario-tom-v3 (27/11/2026)",
+   "fonte": "Banco Central, Copom minutes 276 (PDF); dicionário dicionario-tom-v3 (27/11/2026)",
+   "paragrafos": [
+    {
+     "paragrafo": 1,
+     "H": 0,
+     "D": 0,
+     "rotulo": 0,
+     "pares": []
+    },
+    {
+     "paragrafo": 2,
+     "H": 0,
+     "D": 1,
+     "rotulo": -1,
+     "pares": [
+      {
+       "termo": "growth",
+       "grupo": "atividade",
+       "modificador": "moderation",
+       "negacao": false,
+       "sinal": -1,
+       "trecho": "path of moderation on economic growth while the"
+      }
+     ]
+    },
+    {
+     "paragrafo": 3,
+     "H": 2,
+     "D": 0,
+     "rotulo": 1,
+     "pares": [
+      {
+       "termo": "inflation",
+       "grupo": "precos",
+       "modificador": "above",
+       "negacao": false,
+       "sinal": 1,
+       "trecho": "but remained above the inflation target"
+      },
+      {
+       "termo": "inflation",
+       "grupo": "precos",
+       "modificador": "above",
+       "negacao": false,
+       "sinal": 1,
+       "trecho": "survey remained above the inflation target and"
+      }
+     ]
+    },
+    {
+     "paragrafo": 4,
+     "H": 0,
+     "D": 0,
+     "rotulo": 0,
+     "pares": []
+    },
+    {
+     "paragrafo": 5,
+     "H": 0,
+     "D": 2,
+     "rotulo": -1,
+     "pares": [
+      {
+       "termo": "growth",
+       "grupo": "atividade",
+       "modificador": "moderate",
+       "negacao": false,
+       "sinal": -1,
+       "trecho": "trajectory of moderate growth as anticipated"
+      },
+      {
+       "termo": "demand",
+       "grupo": "atividade",
+       "modificador": "slowdown",
+       "negacao": false,
+       "sinal": -1,
+       "trecho": "the aggregate demand slowdown is an"
+      }
+     ]
+    },
+    {
+     "paragrafo": 6,
+     "H": 0,
+     "D": 0,
+     "rotulo": 0,
+     "pares": []
+    },
+    {
+     "paragrafo": 7,
+     "H": 0,
+     "D": 0,
+     "rotulo": 0,
+     "pares": []
+    },
+    {
+     "paragrafo": 8,
+     "H": 3,
+     "D": 1,
+     "rotulo": 1,
+     "pares": [
+      {
+       "termo": "activity",
+       "grupo": "atividade",
+       "modificador": "higher",
+       "negacao": false,
+       "sinal": 1,
+       "trecho": "of economic activity over time is higher in environments"
+      },
+      {
+       "termo": "expectations",
+       "grupo": "precos",
+       "modificador": "deanchored",
+       "negacao": false,
+       "sinal": 1,
+       "trecho": "environments with deanchored expectations"
+      },
+      {
+       "termo": "cost",
+       "grupo": "precos",
+       "modificador": "lower",
+       "negacao": false,
+       "sinal": -1,
+       "trecho": "at a lower cost"
+      },
+      {
+       "termo": "expectations",
+       "grupo": "precos",
+       "modificador": "deanchored",
+       "negacao": false,
+       "sinal": 1,
+       "trecho": "environment of deanchored expectations as currently"
+      }
+     ]
+    },
+    {
+     "paragrafo": 9,
+     "H": 2,
+     "D": 1,
+     "rotulo": 1,
+     "pares": [
+      {
+       "termo": "inflation",
+       "grupo": "precos",
+       "modificador": "easing",
+       "negacao": false,
+       "sinal": -1,
+       "trecho": "recent inflation readings show an easing both in"
+      },
+      {
+       "termo": "labor",
+       "grupo": "atividade",
+       "modificador": "resilient",
+       "negacao": false,
+       "sinal": 1,
+       "trecho": "albeit more resilient responding to a labor market that"
+      },
+      {
+       "termo": "inflation",
+       "grupo": "precos",
+       "modificador": "persists",
+       "negacao": false,
+       "sinal": 1,
+       "trecho": "the interpretation persists that inflation is being"
+      }
+     ]
+    },
+    {
+     "paragrafo": 10,
+     "H": 0,
+     "D": 0,
+     "rotulo": 0,
+     "pares": []
+    },
+    {
+     "paragrafo": 11,
+     "H": 0,
+     "D": 0,
+     "rotulo": 0,
+     "pares": []
+    },
+    {
+     "paragrafo": 12,
+     "H": 3,
+     "D": 1,
+     "rotulo": 1,
+     "pares": [
+      {
+       "termo": "inflation",
+       "grupo": "precos",
+       "modificador": "higher",
+       "negacao": false,
+       "sinal": 1,
+       "trecho": "to present higher than usual inflation risks to"
+      },
+      {
+       "termo": "inflation",
+       "grupo": "precos",
+       "modificador": "reduction",
+       "negacao": false,
+       "sinal": -1,
+       "trecho": "the longer-term inflation outlook with some reduction in uncertainties"
+      },
+      {
+       "termo": "risks",
+       "grupo": "riscos",
+       "modificador": "upside",
+       "negacao": false,
+       "sinal": 1,
+       "trecho": "among the upside risks for the"
+      },
+      {
+       "termo": "inflation",
+       "grupo": "precos",
+       "modificador": "deanchoring",
+       "negacao": false,
+       "sinal": 1,
+       "trecho": "period of deanchoring of inflation expectations"
+      }
+     ]
+    },
+    {
+     "paragrafo": 13,
+     "H": 0,
+     "D": 0,
+     "rotulo": 0,
+     "pares": []
+    },
+    {
+     "paragrafo": 14,
+     "H": 2,
+     "D": 0,
+     "rotulo": 1,
+     "pares": [
+      {
+       "termo": "rate",
+       "grupo": "juros",
+       "modificador": "increase",
+       "negacao": false,
+       "sinal": 1,
+       "trecho": "the firm increase in the policy rate to counteract"
+      },
+      {
+       "termo": "inflation",
+       "grupo": "precos",
+       "modificador": "deterioration",
+       "negacao": false,
+       "sinal": 1,
+       "trecho": "counteract a deterioration in the inflation scenario"
+      }
+     ]
+    },
+    {
+     "paragrafo": 15,
+     "H": 0,
+     "D": 0,
+     "rotulo": 0,
+     "pares": []
+    },
+    {
+     "paragrafo": 16,
+     "H": 0,
+     "D": 1,
+     "rotulo": -1,
+     "pares": [
+      {
+       "termo": "activity",
+       "grupo": "atividade",
+       "modificador": "deceleration",
+       "negacao": false,
+       "sinal": -1,
+       "trecho": "of economic activity deceleration and its"
+      }
+     ]
+    },
+    {
+     "paragrafo": 17,
+     "H": 0,
+     "D": 0,
+     "rotulo": 0,
+     "pares": []
+    },
+    {
+     "paragrafo": 18,
+     "H": 0,
+     "D": 1,
+     "rotulo": -1,
+     "pares": [
+      {
+       "termo": "inflation",
+       "grupo": "precos",
+       "modificador": "lower",
+       "negacao": false,
+       "sinal": -1,
+       "trecho": "more evident lower inflation and monetary"
+      }
+     ]
+    }
+   ],
+   "saldo_manual": -9,
+   "novo": {
+    "H": 6,
+    "D": 6,
+    "indice": 0.0,
+    "saldo": -2,
+    "paragrafos": [
+     {
+      "paragrafo": 1,
+      "H": 0,
+      "D": 0,
+      "rotulo": 0,
+      "pares": []
+     },
+     {
+      "paragrafo": 2,
+      "H": 0,
+      "D": 1,
+      "rotulo": -1,
+      "pares": [
+       {
+        "termo": "growth",
+        "grupo": "atividade",
+        "modificador": "moderation",
+        "negacao": false,
+        "sinal": -1,
+        "trecho": "path of moderation on economic growth while the"
+       }
+      ]
+     },
+     {
+      "paragrafo": 3,
+      "H": 2,
+      "D": 0,
+      "rotulo": 1,
+      "pares": [
+       {
+        "termo": "inflation",
+        "grupo": "precos",
+        "modificador": "above",
+        "negacao": false,
+        "sinal": 1,
+        "trecho": "but remained above the inflation target"
+       },
+       {
+        "termo": "inflation",
+        "grupo": "precos",
+        "modificador": "above",
+        "negacao": false,
+        "sinal": 1,
+        "trecho": "survey remained above the inflation target and"
+       }
+      ]
+     },
+     {
+      "paragrafo": 4,
+      "H": 0,
+      "D": 0,
+      "rotulo": 0,
+      "pares": []
+     },
+     {
+      "paragrafo": 5,
+      "H": 0,
+      "D": 1,
+      "rotulo": -1,
+      "pares": [
+       {
+        "termo": "demand",
+        "grupo": "atividade",
+        "modificador": "slowdown",
+        "negacao": false,
+        "sinal": -1,
+        "trecho": "the aggregate demand slowdown is an"
+       }
+      ]
+     },
+     {
+      "paragrafo": 6,
+      "H": 0,
+      "D": 0,
+      "rotulo": 0,
+      "pares": []
+     },
+     {
+      "paragrafo": 7,
+      "H": 0,
+      "D": 0,
+      "rotulo": 0,
+      "pares": []
+     },
+     {
+      "paragrafo": 8,
+      "H": 0,
+      "D": 0,
+      "rotulo": 0,
+      "pares": []
+     },
+     {
+      "paragrafo": 9,
+      "H": 1,
+      "D": 1,
+      "rotulo": 0,
+      "pares": [
+       {
+        "termo": "inflation",
+        "grupo": "precos",
+        "modificador": "easing",
+        "negacao": false,
+        "sinal": -1,
+        "trecho": "recent inflation readings show an easing both in"
+       },
+       {
+        "termo": "labor",
+        "grupo": "atividade",
+        "modificador": "resilient",
+        "negacao": false,
+        "sinal": 1,
+        "trecho": "albeit more resilient responding to a labor market that"
+       }
+      ]
+     },
+     {
+      "paragrafo": 10,
+      "H": 0,
+      "D": 0,
+      "rotulo": 0,
+      "pares": []
+     },
+     {
+      "paragrafo": 11,
+      "H": 0,
+      "D": 0,
+      "rotulo": 0,
+      "pares": []
+     },
+     {
+      "paragrafo": 12,
+      "H": 1,
+      "D": 1,
+      "rotulo": 0,
+      "pares": [
+       {
+        "termo": "inflation",
+        "grupo": "precos",
+        "modificador": "higher",
+        "negacao": false,
+        "sinal": 1,
+        "trecho": "to present higher than usual inflation risks to"
+       },
+       {
+        "termo": "inflation",
+        "grupo": "precos",
+        "modificador": "reduction",
+        "negacao": false,
+        "sinal": -1,
+        "trecho": "the longer-term inflation outlook with some reduction in uncertainties"
+       }
+      ]
+     },
+     {
+      "paragrafo": 13,
+      "H": 0,
+      "D": 0,
+      "rotulo": 0,
+      "pares": []
+     },
+     {
+      "paragrafo": 14,
+      "H": 2,
+      "D": 0,
+      "rotulo": 1,
+      "pares": [
+       {
+        "termo": "rate",
+        "grupo": "juros",
+        "modificador": "increase",
+        "negacao": false,
+        "sinal": 1,
+        "trecho": "the firm increase in the policy rate to counteract"
+       },
+       {
+        "termo": "inflation",
+        "grupo": "precos",
+        "modificador": "deterioration",
+        "negacao": false,
+        "sinal": 1,
+        "trecho": "counteract a deterioration in the inflation scenario"
+       }
+      ]
+     },
+     {
+      "paragrafo": 15,
+      "H": 0,
+      "D": 0,
+      "rotulo": 0,
+      "pares": []
+     },
+     {
+      "paragrafo": 16,
+      "H": 0,
+      "D": 1,
+      "rotulo": -1,
+      "pares": [
+       {
+        "termo": "activity",
+        "grupo": "atividade",
+        "modificador": "deceleration",
+        "negacao": false,
+        "sinal": -1,
+        "trecho": "of economic activity deceleration and its"
+       }
+      ]
+     },
+     {
+      "paragrafo": 17,
+      "H": 0,
+      "D": 0,
+      "rotulo": 0,
+      "pares": []
+     },
+     {
+      "paragrafo": 18,
+      "H": 0,
+      "D": 1,
+      "rotulo": -1,
+      "pares": [
+       {
+        "termo": "inflation",
+        "grupo": "precos",
+        "modificador": "lower",
+        "negacao": false,
+        "sinal": -1,
+        "trecho": "more evident lower inflation and monetary"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "reuniao": 277,
+   "H": 9,
+   "D": 7,
+   "indice": 0.125,
+   "saldo": 1,
+   "versao": "dicionario-tom-v3 (27/11/2026)",
+   "fonte": "Banco Central, Copom minutes 277 (PDF); dicionário dicionario-tom-v3 (27/11/2026)",
+   "paragrafos": [
+    {
+     "paragrafo": 1,
+     "H": 0,
+     "D": 0,
+     "rotulo": 0,
+     "pares": []
+    },
+    {
+     "paragrafo": 2,
+     "H": 1,
+     "D": 1,
+     "rotulo": 0,
+     "pares": [
+      {
+       "termo": "activity",
+       "grupo": "atividade",
+       "modificador": "slowdown",
+       "negacao": false,
+       "sinal": -1,
+       "trecho": "the expected slowdown in economic activity while the"
+      },
+      {
+       "termo": "labor",
+       "grupo": "atividade",
+       "modificador": "resilient",
+       "negacao": false,
+       "sinal": 1,
+       "trecho": "while the labor market remains resilient"
+      }
+     ]
+    },
+    {
+     "paragrafo": 3,
+     "H": 2,
+     "D": 0,
+     "rotulo": 1,
+     "pares": [
+      {
+       "termo": "inflation",
+       "grupo": "precos",
+       "modificador": "above",
+       "negacao": false,
+       "sinal": 1,
+       "trecho": "but remained above the inflation target"
+      },
+      {
+       "termo": "inflation",
+       "grupo": "precos",
+       "modificador": "above",
+       "negacao": false,
+       "sinal": 1,
+       "trecho": "survey remained above the inflation target and"
+      }
+     ]
+    },
+    {
+     "paragrafo": 4,
+     "H": 0,
+     "D": 0,
+     "rotulo": 0,
+     "pares": []
+    },
+    {
+     "paragrafo": 5,
+     "H": 0,
+     "D": 3,
+     "rotulo": -1,
+     "pares": [
+      {
+       "termo": "growth",
+       "grupo": "atividade",
+       "modificador": "moderation",
+       "negacao": false,
+       "sinal": -1,
+       "trecho": "trajectory of moderation on growth as anticipated"
+      },
+      {
+       "termo": "demand",
+       "grupo": "atividade",
+       "modificador": "slowdown",
+       "negacao": false,
+       "sinal": -1,
+       "trecho": "the aggregate demand slowdown is an"
+      },
+      {
+       "termo": "gdp",
+       "grupo": "atividade",
+       "modificador": "slowdown",
+       "negacao": false,
+       "sinal": -1,
+       "trecho": "the slowdown in gdp growth at"
+      }
+     ]
+    },
+    {
+     "paragrafo": 6,
+     "H": 0,
+     "D": 0,
+     "rotulo": 0,
+     "pares": []
+    },
+    {
+     "paragrafo": 7,
+     "H": 0,
+     "D": 0,
+     "rotulo": 0,
+     "pares": []
+    },
+    {
+     "paragrafo": 8,
+     "H": 0,
+     "D": 0,
+     "rotulo": 0,
+     "pares": []
+    },
+    {
+     "paragrafo": 9,
+     "H": 4,
+     "D": 1,
+     "rotulo": 1,
+     "pares": [
+      {
+       "termo": "inflation",
+       "grupo": "precos",
+       "modificador": "above",
+       "negacao": false,
+       "sinal": 1,
+       "trecho": "the remaining above the inflation target in"
+      },
+      {
+       "termo": "activity",
+       "grupo": "atividade",
+       "modificador": "higher",
+       "negacao": false,
+       "sinal": 1,
+       "trecho": "of economic activity over time is higher in environments"
+      },
+      {
+       "termo": "expectations",
+       "grupo": "precos",
+       "modificador": "deanchored",
+       "negacao": false,
+       "sinal": 1,
+       "trecho": "environments with deanchored expectations"
+      },
+      {
+       "termo": "cost",
+       "grupo": "precos",
+       "modificador": "lower",
+       "negacao": false,
+       "sinal": -1,
+       "trecho": "at a lower cost"
+      },
+      {
+       "termo": "expectations",
+       "grupo": "precos",
+       "modificador": "deanchored",
+       "negacao": false,
+       "sinal": 1,
+       "trecho": "environment of deanchored expectations as currently"
+      }
+     ]
+    },
+    {
+     "paragrafo": 10,
+     "H": 2,
+     "D": 1,
+     "rotulo": 1,
+     "pares": [
+      {
+       "termo": "inflation",
+       "grupo": "precos",
+       "modificador": "slowdown",
+       "negacao": false,
+       "sinal": -1,
+       "trecho": "indicated some slowdown in inflation both in"
+      },
+      {
+       "termo": "labor",
+       "grupo": "atividade",
+       "modificador": "resilient",
+       "negacao": false,
+       "sinal": 1,
+       "trecho": "albeit more resilient responding to a labor market that"
+      },
+      {
+       "termo": "inflation",
+       "grupo": "precos",
+       "modificador": "persists",
+       "negacao": false,
+       "sinal": 1,
+       "trecho": "the interpretation persists that inflation is being"
+      }
+     ]
+    },
+    {
+     "paragrafo": 11,
+     "H": 0,
+     "D": 0,
+     "rotulo": 0,
+     "pares": []
+    },
+    {
+     "paragrafo": 12,
+     "H": 0,
+     "D": 0,
+     "rotulo": 0,
+     "pares": []
+    },
+    {
+     "paragrafo": 13,
+     "H": 0,
+     "D": 0,
+     "rotulo": 0,
+     "pares": []
+    },
+    {
+     "paragrafo": 14,
+     "H": 0,
+     "D": 0,
+     "rotulo": 0,
+     "pares": []
+    },
+    {
+     "paragrafo": 15,
+     "H": 0,
+     "D": 1,
+     "rotulo": -1,
+     "pares": [
+      {
+       "termo": "activity",
+       "grupo": "atividade",
+       "modificador": "slowdown",
+       "negacao": false,
+       "sinal": -1,
+       "trecho": "of economic activity slowdown and its"
+      }
+     ]
+    },
+    {
+     "paragrafo": 16,
+     "H": 0,
+     "D": 0,
+     "rotulo": 0,
+     "pares": []
+    },
+    {
+     "paragrafo": 17,
+     "H": 0,
+     "D": 0,
+     "rotulo": 0,
+     "pares": []
+    }
+   ],
+   "saldo_manual": -4,
+   "novo": {
+    "H": 6,
+    "D": 6,
+    "indice": 0.0,
+    "saldo": 1,
+    "paragrafos": [
+     {
+      "paragrafo": 1,
+      "H": 0,
+      "D": 0,
+      "rotulo": 0,
+      "pares": []
+     },
+     {
+      "paragrafo": 2,
+      "H": 1,
+      "D": 1,
+      "rotulo": 0,
+      "pares": [
+       {
+        "termo": "activity",
+        "grupo": "atividade",
+        "modificador": "slowdown",
+        "negacao": false,
+        "sinal": -1,
+        "trecho": "the expected slowdown in economic activity while the"
+       },
+       {
+        "termo": "labor",
+        "grupo": "atividade",
+        "modificador": "resilient",
+        "negacao": false,
+        "sinal": 1,
+        "trecho": "while the labor market remains resilient"
+       }
+      ]
+     },
+     {
+      "paragrafo": 3,
+      "H": 2,
+      "D": 0,
+      "rotulo": 1,
+      "pares": [
+       {
+        "termo": "inflation",
+        "grupo": "precos",
+        "modificador": "above",
+        "negacao": false,
+        "sinal": 1,
+        "trecho": "but remained above the inflation target"
+       },
+       {
+        "termo": "inflation",
+        "grupo": "precos",
+        "modificador": "above",
+        "negacao": false,
+        "sinal": 1,
+        "trecho": "survey remained above the inflation target and"
+       }
+      ]
+     },
+     {
+      "paragrafo": 4,
+      "H": 0,
+      "D": 0,
+      "rotulo": 0,
+      "pares": []
+     },
+     {
+      "paragrafo": 5,
+      "H": 0,
+      "D": 3,
+      "rotulo": -1,
+      "pares": [
+       {
+        "termo": "growth",
+        "grupo": "atividade",
+        "modificador": "moderation",
+        "negacao": false,
+        "sinal": -1,
+        "trecho": "trajectory of moderation on growth as anticipated"
+       },
+       {
+        "termo": "demand",
+        "grupo": "atividade",
+        "modificador": "slowdown",
+        "negacao": false,
+        "sinal": -1,
+        "trecho": "the aggregate demand slowdown is an"
+       },
+       {
+        "termo": "gdp",
+        "grupo": "atividade",
+        "modificador": "slowdown",
+        "negacao": false,
+        "sinal": -1,
+        "trecho": "the slowdown in gdp growth at"
+       }
+      ]
+     },
+     {
+      "paragrafo": 6,
+      "H": 0,
+      "D": 0,
+      "rotulo": 0,
+      "pares": []
+     },
+     {
+      "paragrafo": 7,
+      "H": 0,
+      "D": 0,
+      "rotulo": 0,
+      "pares": []
+     },
+     {
+      "paragrafo": 8,
+      "H": 0,
+      "D": 0,
+      "rotulo": 0,
+      "pares": []
+     },
+     {
+      "paragrafo": 9,
+      "H": 1,
+      "D": 0,
+      "rotulo": 1,
+      "pares": [
+       {
+        "termo": "inflation",
+        "grupo": "precos",
+        "modificador": "above",
+        "negacao": false,
+        "sinal": 1,
+        "trecho": "the remaining above the inflation target in"
+       }
+      ]
+     },
+     {
+      "paragrafo": 10,
+      "H": 2,
+      "D": 1,
+      "rotulo": 1,
+      "pares": [
+       {
+        "termo": "inflation",
+        "grupo": "precos",
+        "modificador": "slowdown",
+        "negacao": false,
+        "sinal": -1,
+        "trecho": "indicated some slowdown in inflation both in"
+       },
+       {
+        "termo": "labor",
+        "grupo": "atividade",
+        "modificador": "resilient",
+        "negacao": false,
+        "sinal": 1,
+        "trecho": "albeit more resilient responding to a labor market that"
+       },
+       {
+        "termo": "inflation",
+        "grupo": "precos",
+        "modificador": "persists",
+        "negacao": false,
+        "sinal": 1,
+        "trecho": "the interpretation persists that inflation is being"
+       }
+      ]
+     },
+     {
+      "paragrafo": 11,
+      "H": 0,
+      "D": 0,
+      "rotulo": 0,
+      "pares": []
+     },
+     {
+      "paragrafo": 12,
+      "H": 0,
+      "D": 0,
+      "rotulo": 0,
+      "pares": []
+     },
+     {
+      "paragrafo": 13,
+      "H": 0,
+      "D": 0,
+      "rotulo": 0,
+      "pares": []
+     },
+     {
+      "paragrafo": 14,
+      "H": 0,
+      "D": 0,
+      "rotulo": 0,
+      "pares": []
+     },
+     {
+      "paragrafo": 15,
+      "H": 0,
+      "D": 1,
+      "rotulo": -1,
+      "pares": [
+       {
+        "termo": "activity",
+        "grupo": "atividade",
+        "modificador": "slowdown",
+        "negacao": false,
+        "sinal": -1,
+        "trecho": "of economic activity slowdown and its"
+       }
+      ]
+     },
+     {
+      "paragrafo": 16,
+      "H": 0,
+      "D": 0,
+      "rotulo": 0,
+      "pares": []
+     },
+     {
+      "paragrafo": 17,
+      "H": 0,
+      "D": 0,
+      "rotulo": 0,
+      "pares": []
+     }
+    ]
+   }
+  },
+  {
+   "reuniao": 278,
+   "H": 10,
+   "D": 9,
+   "indice": 0.05263157894736842,
+   "saldo": 0,
+   "versao": "dicionario-tom-v3 (27/11/2026)",
+   "fonte": "Banco Central, Copom minutes 278 (PDF); dicionário dicionario-tom-v3 (27/11/2026)",
+   "paragrafos": [
+    {
+     "paragrafo": 1,
+     "H": 0,
+     "D": 0,
+     "rotulo": 0,
+     "pares": []
+    },
+    {
+     "paragrafo": 2,
+     "H": 0,
+     "D": 1,
+     "rotulo": -1,
+     "pares": [
+      {
+       "termo": "growth",
+       "grupo": "atividade",
+       "modificador": "moderation",
+       "negacao": false,
+       "sinal": -1,
+       "trecho": "path of moderation on economic growth while the"
+      }
+     ]
+    },
+    {
+     "paragrafo": 3,
+     "H": 2,
+     "D": 0,
+     "rotulo": 1,
+     "pares": [
+      {
+       "termo": "inflation",
+       "grupo": "precos",
+       "modificador": "risen",
+       "negacao": false,
+       "sinal": 1,
+       "trecho": "of underlying inflation have risen moving further"
+      },
+      {
+       "termo": "inflation",
+       "grupo": "precos",
+       "modificador": "above",
+       "negacao": false,
+       "sinal": 1,
+       "trecho": "survey remained above the inflation target and"
+      }
+     ]
+    },
+    {
+     "paragrafo": 4,
+     "H": 0,
+     "D": 0,
+     "rotulo": 0,
+     "pares": []
+    },
+    {
+     "paragrafo": 5,
+     "H": 0,
+     "D": 3,
+     "rotulo": -1,
+     "pares": [
+      {
+       "termo": "growth",
+       "grupo": "atividade",
+       "modificador": "moderation",
+       "negacao": false,
+       "sinal": -1,
+       "trecho": "trajectory of moderation on growth as anticipated"
+      },
+      {
+       "termo": "demand",
+       "grupo": "atividade",
+       "modificador": "slowdown",
+       "negacao": false,
+       "sinal": -1,
+       "trecho": "the aggregate demand slowdown is an"
+      },
+      {
+       "termo": "credit",
+       "grupo": "atividade",
+       "modificador": "slowdown",
+       "negacao": false,
+       "sinal": -1,
+       "trecho": "through the slowdown in the credit balance particularly"
+      }
+     ]
+    },
+    {
+     "paragrafo": 6,
+     "H": 0,
+     "D": 0,
+     "rotulo": 0,
+     "pares": []
+    },
+    {
+     "paragrafo": 7,
+     "H": 0,
+     "D": 0,
+     "rotulo": 0,
+     "pares": []
+    },
+    {
+     "paragrafo": 8,
+     "H": 0,
+     "D": 0,
+     "rotulo": 0,
+     "pares": []
+    },
+    {
+     "paragrafo": 9,
+     "H": 5,
+     "D": 1,
+     "rotulo": 1,
+     "pares": [
+      {
+       "termo": "inflation",
+       "grupo": "precos",
+       "modificador": "above",
+       "negacao": false,
+       "sinal": 1,
+       "trecho": "the remaining above the inflation target in"
+      },
+      {
+       "termo": "inflation",
+       "grupo": "precos",
+       "modificador": "deanchoring",
+       "negacao": false,
+       "sinal": 1,
+       "trecho": "a further deanchoring of inflation expectations has"
+      },
+      {
+       "termo": "activity",
+       "grupo": "atividade",
+       "modificador": "higher",
+       "negacao": false,
+       "sinal": 1,
+       "trecho": "of economic activity over time is higher in environments"
+      },
+      {
+       "termo": "expectations",
+       "grupo": "precos",
+       "modificador": "deanchored",
+       "negacao": false,
+       "sinal": 1,
+       "trecho": "environments with deanchored expectations"
+      },
+      {
+       "termo": "cost",
+       "grupo": "precos",
+       "modificador": "lower",
+       "negacao": false,
+       "sinal": -1,
+       "trecho": "at a lower cost"
+      },
+      {
+       "termo": "expectations",
+       "grupo": "precos",
+       "modificador": "deanchored",
+       "negacao": false,
+       "sinal": 1,
+       "trecho": "environment of deanchored expectations as currently"
+      }
+     ]
+    },
+    {
+     "paragrafo": 10,
+     "H": 2,
+     "D": 1,
+     "rotulo": 1,
+     "pares": [
+      {
+       "termo": "inflation",
+       "grupo": "precos",
+       "modificador": "slowdown",
+       "negacao": false,
+       "sinal": -1,
+       "trecho": "indicated some slowdown in inflation both in"
+      },
+      {
+       "termo": "labor",
+       "grupo": "atividade",
+       "modificador": "resilient",
+       "negacao": false,
+       "sinal": 1,
+       "trecho": "albeit more resilient responding to a labor market that"
+      },
+      {
+       "termo": "inflation",
+       "grupo": "precos",
+       "modificador": "persists",
+       "negacao": false,
+       "sinal": 1,
+       "trecho": "the interpretation persists that inflation is being"
+      }
+     ]
+    },
+    {
+     "paragrafo": 11,
+     "H": 0,
+     "D": 0,
+     "rotulo": 0,
+     "pares": []
+    },
+    {
+     "paragrafo": 12,
+     "H": 0,
+     "D": 0,
+     "rotulo": 0,
+     "pares": []
+    },
+    {
+     "paragrafo": 13,
+     "H": 1,
+     "D": 1,
+     "rotulo": 0,
+     "pares": [
+      {
+       "termo": "activity",
+       "grupo": "atividade",
+       "modificador": "deceleration",
+       "negacao": false,
+       "sinal": -1,
+       "trecho": "projected deceleration of domestic economic activity impacting the"
+      },
+      {
+       "termo": "inflation",
+       "grupo": "precos",
+       "modificador": "deanchoring",
+       "negacao": false,
+       "sinal": 1,
+       "trecho": "a further deanchoring of inflation expectations over"
+      }
+     ]
+    },
+    {
+     "paragrafo": 14,
+     "H": 0,
+     "D": 0,
+     "rotulo": 0,
+     "pares": []
+    },
+    {
+     "paragrafo": 15,
+     "H": 0,
+     "D": 2,
+     "rotulo": -1,
+     "pares": [
+      {
+       "termo": "selic",
+       "grupo": "juros",
+       "modificador": "reduction",
+       "negacao": false,
+       "sinal": -1,
+       "trecho": "reduction in the selic rate is"
+      },
+      {
+       "termo": "activity",
+       "grupo": "atividade",
+       "modificador": "slowdown",
+       "negacao": false,
+       "sinal": -1,
+       "trecho": "of economic activity slowdown and its"
+      }
+     ]
+    },
+    {
+     "paragrafo": 16,
+     "H": 0,
+     "D": 0,
+     "rotulo": 0,
+     "pares": []
+    },
+    {
+     "paragrafo": 17,
+     "H": 0,
+     "D": 0,
+     "rotulo": 0,
+     "pares": []
+    }
+   ],
+   "saldo_manual": 1,
+   "novo": {
+    "H": 5,
+    "D": 4,
+    "indice": 0.1111111111111111,
+    "saldo": 0,
+    "paragrafos": [
+     {
+      "paragrafo": 1,
+      "H": 0,
+      "D": 0,
+      "rotulo": 0,
+      "pares": []
+     },
+     {
+      "paragrafo": 2,
+      "H": 0,
+      "D": 1,
+      "rotulo": -1,
+      "pares": [
+       {
+        "termo": "growth",
+        "grupo": "atividade",
+        "modificador": "moderation",
+        "negacao": false,
+        "sinal": -1,
+        "trecho": "path of moderation on economic growth while the"
+       }
+      ]
+     },
+     {
+      "paragrafo": 3,
+      "H": 2,
+      "D": 0,
+      "rotulo": 1,
+      "pares": [
+       {
+        "termo": "inflation",
+        "grupo": "precos",
+        "modificador": "risen",
+        "negacao": false,
+        "sinal": 1,
+        "trecho": "of underlying inflation have risen moving further"
+       },
+       {
+        "termo": "inflation",
+        "grupo": "precos",
+        "modificador": "above",
+        "negacao": false,
+        "sinal": 1,
+        "trecho": "survey remained above the inflation target and"
+       }
+      ]
+     },
+     {
+      "paragrafo": 4,
+      "H": 0,
+      "D": 0,
+      "rotulo": 0,
+      "pares": []
+     },
+     {
+      "paragrafo": 5,
+      "H": 0,
+      "D": 1,
+      "rotulo": -1,
+      "pares": [
+       {
+        "termo": "credit",
+        "grupo": "atividade",
+        "modificador": "slowdown",
+        "negacao": false,
+        "sinal": -1,
+        "trecho": "through the slowdown in the credit balance particularly"
+       }
+      ]
+     },
+     {
+      "paragrafo": 6,
+      "H": 0,
+      "D": 0,
+      "rotulo": 0,
+      "pares": []
+     },
+     {
+      "paragrafo": 7,
+      "H": 0,
+      "D": 0,
+      "rotulo": 0,
+      "pares": []
+     },
+     {
+      "paragrafo": 8,
+      "H": 0,
+      "D": 0,
+      "rotulo": 0,
+      "pares": []
+     },
+     {
+      "paragrafo": 9,
+      "H": 1,
+      "D": 0,
+      "rotulo": 1,
+      "pares": [
+       {
+        "termo": "inflation",
+        "grupo": "precos",
+        "modificador": "deanchoring",
+        "negacao": false,
+        "sinal": 1,
+        "trecho": "a further deanchoring of inflation expectations has"
+       }
+      ]
+     },
+     {
+      "paragrafo": 10,
+      "H": 1,
+      "D": 0,
+      "rotulo": 1,
+      "pares": [
+       {
+        "termo": "inflation",
+        "grupo": "precos",
+        "modificador": "persists",
+        "negacao": false,
+        "sinal": 1,
+        "trecho": "the interpretation persists that inflation is being"
+       }
+      ]
+     },
+     {
+      "paragrafo": 11,
+      "H": 0,
+      "D": 0,
+      "rotulo": 0,
+      "pares": []
+     },
+     {
+      "paragrafo": 12,
+      "H": 0,
+      "D": 0,
+      "rotulo": 0,
+      "pares": []
+     },
+     {
+      "paragrafo": 13,
+      "H": 1,
+      "D": 1,
+      "rotulo": 0,
+      "pares": [
+       {
+        "termo": "activity",
+        "grupo": "atividade",
+        "modificador": "deceleration",
+        "negacao": false,
+        "sinal": -1,
+        "trecho": "projected deceleration of domestic economic activity impacting the"
+       },
+       {
+        "termo": "inflation",
+        "grupo": "precos",
+        "modificador": "deanchoring",
+        "negacao": false,
+        "sinal": 1,
+        "trecho": "a further deanchoring of inflation expectations over"
+       }
+      ]
+     },
+     {
+      "paragrafo": 14,
+      "H": 0,
+      "D": 0,
+      "rotulo": 0,
+      "pares": []
+     },
+     {
+      "paragrafo": 15,
+      "H": 0,
+      "D": 1,
+      "rotulo": -1,
+      "pares": [
+       {
+        "termo": "selic",
+        "grupo": "juros",
+        "modificador": "reduction",
+        "negacao": false,
+        "sinal": -1,
+        "trecho": "reduction in the selic rate is"
+       }
+      ]
+     },
+     {
+      "paragrafo": 16,
+      "H": 0,
+      "D": 0,
+      "rotulo": 0,
+      "pares": []
+     },
+     {
+      "paragrafo": 17,
+      "H": 0,
+      "D": 0,
+      "rotulo": 0,
+      "pares": []
+     }
+    ]
+   }
+  },
+  {
+   "reuniao": 279,
+   "H": 14,
+   "D": 7,
+   "indice": 0.3333333333333333,
+   "saldo": 5,
+   "versao": "dicionario-tom-v3 (27/11/2026)",
+   "fonte": "Banco Central, Copom minutes 279 (PDF); dicionário dicionario-tom-v3 (27/11/2026)",
+   "paragrafos": [
+    {
+     "paragrafo": 1,
+     "H": 0,
+     "D": 0,
+     "rotulo": 0,
+     "pares": []
+    },
+    {
+     "paragrafo": 2,
+     "H": 2,
+     "D": 0,
+     "rotulo": 1,
+     "pares": [
+      {
+       "termo": "activity",
+       "grupo": "atividade",
+       "modificador": "acceleration",
+       "negacao": false,
+       "sinal": 1,
+       "trecho": "shows economic activity acceleration during the"
+      },
+      {
+       "termo": "inflation",
+       "grupo": "precos",
+       "modificador": "accelerated",
+       "negacao": false,
+       "sinal": 1,
+       "trecho": "of underlying inflation accelerated moving further"
+      }
+     ]
+    },
+    {
+     "paragrafo": 3,
+     "H": 1,
+     "D": 0,
+     "rotulo": 1,
+     "pares": [
+      {
+       "termo": "inflation",
+       "grupo": "precos",
+       "modificador": "above",
+       "negacao": false,
+       "sinal": 1,
+       "trecho": "survey remained above the inflation target and"
+      }
+     ]
+    },
+    {
+     "paragrafo": 4,
+     "H": 0,
+     "D": 0,
+     "rotulo": 0,
+     "pares": []
+    },
+    {
+     "paragrafo": 5,
+     "H": 0,
+     "D": 3,
+     "rotulo": -1,
+     "pares": [
+      {
+       "termo": "growth",
+       "grupo": "atividade",
+       "modificador": "moderation",
+       "negacao": false,
+       "sinal": -1,
+       "trecho": "trajectory of moderation on growth as anticipated"
+      },
+      {
+       "termo": "demand",
+       "grupo": "atividade",
+       "modificador": "slowdown",
+       "negacao": false,
+       "sinal": -1,
+       "trecho": "the aggregate demand slowdown is an"
+      },
+      {
+       "termo": "credit",
+       "grupo": "atividade",
+       "modificador": "slowdown",
+       "negacao": false,
+       "sinal": -1,
+       "trecho": "through the slowdown in the credit balance particularly"
+      }
+     ]
+    },
+    {
+     "paragrafo": 6,
+     "H": 0,
+     "D": 0,
+     "rotulo": 0,
+     "pares": []
+    },
+    {
+     "paragrafo": 7,
+     "H": 0,
+     "D": 0,
+     "rotulo": 0,
+     "pares": []
+    },
+    {
+     "paragrafo": 8,
+     "H": 0,
+     "D": 0,
+     "rotulo": 0,
+     "pares": []
+    },
+    {
+     "paragrafo": 9,
+     "H": 5,
+     "D": 1,
+     "rotulo": 1,
+     "pares": [
+      {
+       "termo": "inflation",
+       "grupo": "precos",
+       "modificador": "above",
+       "negacao": false,
+       "sinal": 1,
+       "trecho": "agents remain above the inflation target in"
+      },
+      {
+       "termo": "inflation",
+       "grupo": "precos",
+       "modificador": "deanchoring",
+       "negacao": false,
+       "sinal": 1,
+       "trecho": "a further deanchoring of inflation expectations has"
+      },
+      {
+       "termo": "activity",
+       "grupo": "atividade",
+       "modificador": "higher",
+       "negacao": false,
+       "sinal": 1,
+       "trecho": "of economic activity over time is higher in environments"
+      },
+      {
+       "termo": "expectations",
+       "grupo": "precos",
+       "modificador": "deanchored",
+       "negacao": false,
+       "sinal": 1,
+       "trecho": "environments with deanchored expectations"
+      },
+      {
+       "termo": "cost",
+       "grupo": "precos",
+       "modificador": "lower",
+       "negacao": false,
+       "sinal": -1,
+       "trecho": "at a lower cost"
+      },
+      {
+       "termo": "expectations",
+       "grupo": "precos",
+       "modificador": "deanchored",
+       "negacao": false,
+       "sinal": 1,
+       "trecho": "environment of deanchored expectations as currently"
+      }
+     ]
+    },
+    {
+     "paragrafo": 10,
+     "H": 2,
+     "D": 1,
+     "rotulo": 1,
+     "pares": [
+      {
+       "termo": "inflation",
+       "grupo": "precos",
+       "modificador": "slowdown",
+       "negacao": false,
+       "sinal": -1,
+       "trecho": "indicated some slowdown in inflation both in"
+      },
+      {
+       "termo": "labor",
+       "grupo": "atividade",
+       "modificador": "resilient",
+       "negacao": false,
+       "sinal": 1,
+       "trecho": "albeit more resilient responding to a labor market that"
+      },
+      {
+       "termo": "inflation",
+       "grupo": "precos",
+       "modificador": "persists",
+       "negacao": false,
+       "sinal": 1,
+       "trecho": "the interpretation persists that inflation is being"
+      }
+     ]
+    },
+    {
+     "paragrafo": 11,
+     "H": 0,
+     "D": 0,
+     "rotulo": 0,
+     "pares": []
+    },
+    {
+     "paragrafo": 12,
+     "H": 0,
+     "D": 0,
+     "rotulo": 0,
+     "pares": []
+    },
+    {
+     "paragrafo": 13,
+     "H": 2,
+     "D": 1,
+     "rotulo": 1,
+     "pares": [
+      {
+       "termo": "asymmetry",
+       "grupo": "riscos",
+       "modificador": "upward",
+       "negacao": false,
+       "sinal": 1,
+       "trecho": "with an upward asymmetry"
+      },
+      {
+       "termo": "growth",
+       "grupo": "atividade",
+       "modificador": "above",
+       "negacao": false,
+       "sinal": 1,
+       "trecho": "activity growth above potential output"
+      },
+      {
+       "termo": "growth",
+       "grupo": "atividade",
+       "modificador": "weakening",
+       "negacao": false,
+       "sinal": -1,
+       "trecho": "activity growth above potential output weakening some of"
+      }
+     ]
+    },
+    {
+     "paragrafo": 14,
+     "H": 0,
+     "D": 0,
+     "rotulo": 0,
+     "pares": []
+    },
+    {
+     "paragrafo": 15,
+     "H": 0,
+     "D": 0,
+     "rotulo": 0,
+     "pares": []
+    },
+    {
+     "paragrafo": 16,
+     "H": 1,
+     "D": 0,
+     "rotulo": 1,
+     "pares": [
+      {
+       "termo": "ipca",
+       "grupo": "precos",
+       "modificador": "highlighted",
+       "negacao": false,
+       "sinal": 1,
+       "trecho": "it was highlighted that the latest ipca print already"
+      }
+     ]
+    },
+    {
+     "paragrafo": 17,
+     "H": 0,
+     "D": 0,
+     "rotulo": 0,
+     "pares": []
+    },
+    {
+     "paragrafo": 18,
+     "H": 0,
+     "D": 1,
+     "rotulo": -1,
+     "pares": [
+      {
+       "termo": "inflation",
+       "grupo": "precos",
+       "modificador": "below",
+       "negacao": false,
+       "sinal": -1,
+       "trecho": "quarters of inflation below the target"
+      }
+     ]
+    },
+    {
+     "paragrafo": 19,
+     "H": 0,
+     "D": 0,
+     "rotulo": 0,
+     "pares": []
+    },
+    {
+     "paragrafo": 20,
+     "H": 0,
+     "D": 0,
+     "rotulo": 0,
+     "pares": []
+    },
+    {
+     "paragrafo": 21,
+     "H": 0,
+     "D": 0,
+     "rotulo": 0,
+     "pares": []
+    },
+    {
+     "paragrafo": 22,
+     "H": 1,
+     "D": 0,
+     "rotulo": 1,
+     "pares": [
+      {
+       "termo": "risks",
+       "grupo": "riscos",
+       "modificador": "upside",
+       "negacao": false,
+       "sinal": 1,
+       "trecho": "with asymmetric upside risks to prices"
+      }
+     ]
+    },
+    {
+     "paragrafo": 23,
+     "H": 0,
+     "D": 0,
+     "rotulo": 0,
+     "pares": []
+    },
+    {
+     "paragrafo": 24,
+     "H": 0,
+     "D": 0,
+     "rotulo": 0,
+     "pares": []
+    }
+   ],
+   "saldo_manual": 5,
+   "novo": {
+    "H": 8,
+    "D": 3,
+    "indice": 0.45454545454545453,
+    "saldo": 4,
+    "paragrafos": [
+     {
+      "paragrafo": 1,
+      "H": 0,
+      "D": 0,
+      "rotulo": 0,
+      "pares": []
+     },
+     {
+      "paragrafo": 2,
+      "H": 2,
+      "D": 0,
+      "rotulo": 1,
+      "pares": [
+       {
+        "termo": "activity",
+        "grupo": "atividade",
+        "modificador": "acceleration",
+        "negacao": false,
+        "sinal": 1,
+        "trecho": "shows economic activity acceleration during the"
+       },
+       {
+        "termo": "inflation",
+        "grupo": "precos",
+        "modificador": "accelerated",
+        "negacao": false,
+        "sinal": 1,
+        "trecho": "of underlying inflation accelerated moving further"
+       }
+      ]
+     },
+     {
+      "paragrafo": 3,
+      "H": 1,
+      "D": 0,
+      "rotulo": 1,
+      "pares": [
+       {
+        "termo": "inflation",
+        "grupo": "precos",
+        "modificador": "above",
+        "negacao": false,
+        "sinal": 1,
+        "trecho": "survey remained above the inflation target and"
+       }
+      ]
+     },
+     {
+      "paragrafo": 4,
+      "H": 0,
+      "D": 0,
+      "rotulo": 0,
+      "pares": []
+     },
+     {
+      "paragrafo": 5,
+      "H": 0,
+      "D": 1,
+      "rotulo": -1,
+      "pares": [
+       {
+        "termo": "credit",
+        "grupo": "atividade",
+        "modificador": "slowdown",
+        "negacao": false,
+        "sinal": -1,
+        "trecho": "through the slowdown in the credit balance particularly"
+       }
+      ]
+     },
+     {
+      "paragrafo": 6,
+      "H": 0,
+      "D": 0,
+      "rotulo": 0,
+      "pares": []
+     },
+     {
+      "paragrafo": 7,
+      "H": 0,
+      "D": 0,
+      "rotulo": 0,
+      "pares": []
+     },
+     {
+      "paragrafo": 8,
+      "H": 0,
+      "D": 0,
+      "rotulo": 0,
+      "pares": []
+     },
+     {
+      "paragrafo": 9,
+      "H": 1,
+      "D": 0,
+      "rotulo": 1,
+      "pares": [
+       {
+        "termo": "inflation",
+        "grupo": "precos",
+        "modificador": "above",
+        "negacao": false,
+        "sinal": 1,
+        "trecho": "agents remain above the inflation target in"
+       }
+      ]
+     },
+     {
+      "paragrafo": 10,
+      "H": 0,
+      "D": 0,
+      "rotulo": 0,
+      "pares": []
+     },
+     {
+      "paragrafo": 11,
+      "H": 0,
+      "D": 0,
+      "rotulo": 0,
+      "pares": []
+     },
+     {
+      "paragrafo": 12,
+      "H": 0,
+      "D": 0,
+      "rotulo": 0,
+      "pares": []
+     },
+     {
+      "paragrafo": 13,
+      "H": 2,
+      "D": 1,
+      "rotulo": 1,
+      "pares": [
+       {
+        "termo": "asymmetry",
+        "grupo": "riscos",
+        "modificador": "upward",
+        "negacao": false,
+        "sinal": 1,
+        "trecho": "with an upward asymmetry"
+       },
+       {
+        "termo": "growth",
+        "grupo": "atividade",
+        "modificador": "above",
+        "negacao": false,
+        "sinal": 1,
+        "trecho": "activity growth above potential output"
+       },
+       {
+        "termo": "growth",
+        "grupo": "atividade",
+        "modificador": "weakening",
+        "negacao": false,
+        "sinal": -1,
+        "trecho": "activity growth above potential output weakening some of"
+       }
+      ]
+     },
+     {
+      "paragrafo": 14,
+      "H": 0,
+      "D": 0,
+      "rotulo": 0,
+      "pares": []
+     },
+     {
+      "paragrafo": 15,
+      "H": 0,
+      "D": 0,
+      "rotulo": 0,
+      "pares": []
+     },
+     {
+      "paragrafo": 16,
+      "H": 1,
+      "D": 0,
+      "rotulo": 1,
+      "pares": [
+       {
+        "termo": "ipca",
+        "grupo": "precos",
+        "modificador": "highlighted",
+        "negacao": false,
+        "sinal": 1,
+        "trecho": "it was highlighted that the latest ipca print already"
+       }
+      ]
+     },
+     {
+      "paragrafo": 17,
+      "H": 0,
+      "D": 0,
+      "rotulo": 0,
+      "pares": []
+     },
+     {
+      "paragrafo": 18,
+      "H": 0,
+      "D": 1,
+      "rotulo": -1,
+      "pares": [
+       {
+        "termo": "inflation",
+        "grupo": "precos",
+        "modificador": "below",
+        "negacao": false,
+        "sinal": -1,
+        "trecho": "quarters of inflation below the target"
+       }
+      ]
+     },
+     {
+      "paragrafo": 19,
+      "H": 0,
+      "D": 0,
+      "rotulo": 0,
+      "pares": []
+     },
+     {
+      "paragrafo": 20,
+      "H": 0,
+      "D": 0,
+      "rotulo": 0,
+      "pares": []
+     },
+     {
+      "paragrafo": 21,
+      "H": 0,
+      "D": 0,
+      "rotulo": 0,
+      "pares": []
+     },
+     {
+      "paragrafo": 22,
+      "H": 1,
+      "D": 0,
+      "rotulo": 1,
+      "pares": [
+       {
+        "termo": "risks",
+        "grupo": "riscos",
+        "modificador": "upside",
+        "negacao": false,
+        "sinal": 1,
+        "trecho": "with asymmetric upside risks to prices"
+       }
+      ]
+     },
+     {
+      "paragrafo": 23,
+      "H": 0,
+      "D": 0,
+      "rotulo": 0,
+      "pares": []
+     },
+     {
+      "paragrafo": 24,
+      "H": 0,
+      "D": 0,
+      "rotulo": 0,
+      "pares": []
+     }
+    ]
+   }
+  },
+  {
+   "reuniao": 280,
+   "H": 13,
+   "D": 9,
+   "indice": 0.18181818181818182,
+   "saldo": 1,
+   "versao": "dicionario-tom-v3 (27/11/2026)",
+   "fonte": "Banco Central, Copom minutes 280 (PDF); dicionário dicionario-tom-v3 (27/11/2026)",
+   "paragrafos": [
+    {
+     "paragrafo": 1,
+     "H": 0,
+     "D": 0,
+     "rotulo": 0,
+     "pares": []
+    },
+    {
+     "paragrafo": 2,
+     "H": 2,
+     "D": 3,
+     "rotulo": -1,
+     "pares": [
+      {
+       "termo": "activity",
+       "grupo": "atividade",
+       "modificador": "moderation",
+       "negacao": false,
+       "sinal": -1,
+       "trecho": "a gradual moderation of economic activity albeit at"
+      },
+      {
+       "termo": "activity",
+       "grupo": "atividade",
+       "modificador": "resilient",
+       "negacao": false,
+       "sinal": 1,
+       "trecho": "of economic activity albeit at a resilient level with"
+      },
+      {
+       "termo": "labor",
+       "grupo": "atividade",
+       "modificador": "tight",
+       "negacao": false,
+       "sinal": 1,
+       "trecho": "and a tight labor market"
+      },
+      {
+       "termo": "inflation",
+       "grupo": "precos",
+       "modificador": "decelerated",
+       "negacao": false,
+       "sinal": -1,
+       "trecho": "releases headline inflation decelerated though surpassing"
+      },
+      {
+       "termo": "inflation",
+       "grupo": "precos",
+       "modificador": "decelerated",
+       "negacao": false,
+       "sinal": -1,
+       "trecho": "of underlying inflation decelerated to a"
+      }
+     ]
+    },
+    {
+     "paragrafo": 3,
+     "H": 1,
+     "D": 0,
+     "rotulo": 1,
+     "pares": [
+      {
+       "termo": "inflation",
+       "grupo": "precos",
+       "modificador": "above",
+       "negacao": false,
+       "sinal": 1,
+       "trecho": "survey remained above the inflation target and"
+      }
+     ]
+    },
+    {
+     "paragrafo": 4,
+     "H": 0,
+     "D": 0,
+     "rotulo": 0,
+     "pares": []
+    },
+    {
+     "paragrafo": 5,
+     "H": 0,
+     "D": 1,
+     "rotulo": -1,
+     "pares": [
+      {
+       "termo": "demand",
+       "grupo": "atividade",
+       "modificador": "slowdown",
+       "negacao": false,
+       "sinal": -1,
+       "trecho": "the aggregate demand slowdown is an"
+      }
+     ]
+    },
+    {
+     "paragrafo": 6,
+     "H": 0,
+     "D": 0,
+     "rotulo": 0,
+     "pares": []
+    },
+    {
+     "paragrafo": 7,
+     "H": 0,
+     "D": 0,
+     "rotulo": 0,
+     "pares": []
+    },
+    {
+     "paragrafo": 8,
+     "H": 1,
+     "D": 3,
+     "rotulo": -1,
+     "pares": [
+      {
+       "termo": "inflation",
+       "grupo": "precos",
+       "modificador": "decelerated",
+       "negacao": false,
+       "sinal": -1,
+       "trecho": "headline consumer inflation decelerated in the"
+      },
+      {
+       "termo": "inflation",
+       "grupo": "precos",
+       "modificador": "decelerated",
+       "negacao": false,
+       "sinal": -1,
+       "trecho": "of underlying inflation also decelerated standing slightly"
+      },
+      {
+       "termo": "prices",
+       "grupo": "precos",
+       "modificador": "declined",
+       "negacao": false,
+       "sinal": -1,
+       "trecho": "prices declined largely reflecting"
+      },
+      {
+       "termo": "prices",
+       "grupo": "precos",
+       "modificador": "increase",
+       "negacao": false,
+       "sinal": 1,
+       "trecho": "of manufacturing prices showed a slight increase"
+      }
+     ]
+    },
+    {
+     "paragrafo": 9,
+     "H": 5,
+     "D": 1,
+     "rotulo": 1,
+     "pares": [
+      {
+       "termo": "inflation",
+       "grupo": "precos",
+       "modificador": "above",
+       "negacao": false,
+       "sinal": 1,
+       "trecho": "agents remain above the inflation target in"
+      },
+      {
+       "termo": "activity",
+       "grupo": "atividade",
+       "modificador": "higher",
+       "negacao": false,
+       "sinal": 1,
+       "trecho": "of economic activity over time is higher in environments"
+      },
+      {
+       "termo": "expectations",
+       "grupo": "precos",
+       "modificador": "deanchored",
+       "negacao": false,
+       "sinal": 1,
+       "trecho": "environments with deanchored expectations"
+      },
+      {
+       "termo": "inflation",
+       "grupo": "precos",
+       "modificador": "deanchoring",
+       "negacao": false,
+       "sinal": 1,
+       "trecho": "a further deanchoring of longer-term inflation expectations and"
+      },
+      {
+       "termo": "cost",
+       "grupo": "precos",
+       "modificador": "lower",
+       "negacao": false,
+       "sinal": -1,
+       "trecho": "at a lower cost"
+      },
+      {
+       "termo": "expectations",
+       "grupo": "precos",
+       "modificador": "deanchored",
+       "negacao": false,
+       "sinal": 1,
+       "trecho": "environment of deanchored expectations as currently"
+      }
+     ]
+    },
+    {
+     "paragrafo": 10,
+     "H": 0,
+     "D": 0,
+     "rotulo": 0,
+     "pares": []
+    },
+    {
+     "paragrafo": 11,
+     "H": 0,
+     "D": 0,
+     "rotulo": 0,
+     "pares": []
+    },
+    {
+     "paragrafo": 12,
+     "H": 1,
+     "D": 0,
+     "rotulo": 1,
+     "pares": [
+      {
+       "termo": "asymmetry",
+       "grupo": "riscos",
+       "modificador": "upward",
+       "negacao": false,
+       "sinal": 1,
+       "trecho": "with an upward asymmetry"
+      }
+     ]
+    },
+    {
+     "paragrafo": 13,
+     "H": 0,
+     "D": 0,
+     "rotulo": 0,
+     "pares": []
+    },
+    {
+     "paragrafo": 14,
+     "H": 0,
+     "D": 1,
+     "rotulo": -1,
+     "pares": [
+      {
+       "termo": "inflation",
+       "grupo": "precos",
+       "modificador": "disinflation",
+       "negacao": false,
+       "sinal": -1,
+       "trecho": "in the disinflation process inflation is it"
+      }
+     ]
+    },
+    {
+     "paragrafo": 15,
+     "H": 0,
+     "D": 0,
+     "rotulo": 0,
+     "pares": []
+    },
+    {
+     "paragrafo": 16,
+     "H": 1,
+     "D": 0,
+     "rotulo": 1,
+     "pares": [
+      {
+       "termo": "risks",
+       "grupo": "riscos",
+       "modificador": "upside",
+       "negacao": false,
+       "sinal": 1,
+       "trecho": "with asymmetric upside risks to prices"
+      }
+     ]
+    },
+    {
+     "paragrafo": 17,
+     "H": 0,
+     "D": 0,
+     "rotulo": 0,
+     "pares": []
+    },
+    {
+     "paragrafo": 18,
+     "H": 2,
+     "D": 0,
+     "rotulo": 1,
+     "pares": [
+      {
+       "termo": "expectations",
+       "grupo": "precos",
+       "modificador": "deanchoring",
+       "negacao": false,
+       "sinal": 1,
+       "trecho": "heightened uncertainty deanchoring of expectations and elevated"
+      },
+      {
+       "termo": "risks",
+       "grupo": "riscos",
+       "modificador": "elevated",
+       "negacao": false,
+       "sinal": 1,
+       "trecho": "expectations and elevated risks surrounding the"
+      }
+     ]
+    }
+   ],
+   "saldo_manual": -1,
+   "novo": {
+    "H": 10,
+    "D": 9,
+    "indice": 0.05263157894736842,
+    "saldo": 1,
+    "paragrafos": [
+     {
+      "paragrafo": 1,
+      "H": 0,
+      "D": 0,
+      "rotulo": 0,
+      "pares": []
+     },
+     {
+      "paragrafo": 2,
+      "H": 2,
+      "D": 3,
+      "rotulo": -1,
+      "pares": [
+       {
+        "termo": "activity",
+        "grupo": "atividade",
+        "modificador": "moderation",
+        "negacao": false,
+        "sinal": -1,
+        "trecho": "a gradual moderation of economic activity albeit at"
+       },
+       {
+        "termo": "activity",
+        "grupo": "atividade",
+        "modificador": "resilient",
+        "negacao": false,
+        "sinal": 1,
+        "trecho": "of economic activity albeit at a resilient level with"
+       },
+       {
+        "termo": "labor",
+        "grupo": "atividade",
+        "modificador": "tight",
+        "negacao": false,
+        "sinal": 1,
+        "trecho": "and a tight labor market"
+       },
+       {
+        "termo": "inflation",
+        "grupo": "precos",
+        "modificador": "decelerated",
+        "negacao": false,
+        "sinal": -1,
+        "trecho": "releases headline inflation decelerated though surpassing"
+       },
+       {
+        "termo": "inflation",
+        "grupo": "precos",
+        "modificador": "decelerated",
+        "negacao": false,
+        "sinal": -1,
+        "trecho": "of underlying inflation decelerated to a"
+       }
+      ]
+     },
+     {
+      "paragrafo": 3,
+      "H": 1,
+      "D": 0,
+      "rotulo": 1,
+      "pares": [
+       {
+        "termo": "inflation",
+        "grupo": "precos",
+        "modificador": "above",
+        "negacao": false,
+        "sinal": 1,
+        "trecho": "survey remained above the inflation target and"
+       }
+      ]
+     },
+     {
+      "paragrafo": 4,
+      "H": 0,
+      "D": 0,
+      "rotulo": 0,
+      "pares": []
+     },
+     {
+      "paragrafo": 5,
+      "H": 0,
+      "D": 1,
+      "rotulo": -1,
+      "pares": [
+       {
+        "termo": "demand",
+        "grupo": "atividade",
+        "modificador": "slowdown",
+        "negacao": false,
+        "sinal": -1,
+        "trecho": "the aggregate demand slowdown is an"
+       }
+      ]
+     },
+     {
+      "paragrafo": 6,
+      "H": 0,
+      "D": 0,
+      "rotulo": 0,
+      "pares": []
+     },
+     {
+      "paragrafo": 7,
+      "H": 0,
+      "D": 0,
+      "rotulo": 0,
+      "pares": []
+     },
+     {
+      "paragrafo": 8,
+      "H": 1,
+      "D": 3,
+      "rotulo": -1,
+      "pares": [
+       {
+        "termo": "inflation",
+        "grupo": "precos",
+        "modificador": "decelerated",
+        "negacao": false,
+        "sinal": -1,
+        "trecho": "headline consumer inflation decelerated in the"
+       },
+       {
+        "termo": "inflation",
+        "grupo": "precos",
+        "modificador": "decelerated",
+        "negacao": false,
+        "sinal": -1,
+        "trecho": "of underlying inflation also decelerated standing slightly"
+       },
+       {
+        "termo": "prices",
+        "grupo": "precos",
+        "modificador": "declined",
+        "negacao": false,
+        "sinal": -1,
+        "trecho": "prices declined largely reflecting"
+       },
+       {
+        "termo": "prices",
+        "grupo": "precos",
+        "modificador": "increase",
+        "negacao": false,
+        "sinal": 1,
+        "trecho": "of manufacturing prices showed a slight increase"
+       }
+      ]
+     },
+     {
+      "paragrafo": 9,
+      "H": 2,
+      "D": 1,
+      "rotulo": 1,
+      "pares": [
+       {
+        "termo": "inflation",
+        "grupo": "precos",
+        "modificador": "above",
+        "negacao": false,
+        "sinal": 1,
+        "trecho": "agents remain above the inflation target in"
+       },
+       {
+        "termo": "inflation",
+        "grupo": "precos",
+        "modificador": "deanchoring",
+        "negacao": false,
+        "sinal": 1,
+        "trecho": "a further deanchoring of longer-term inflation expectations and"
+       },
+       {
+        "termo": "cost",
+        "grupo": "precos",
+        "modificador": "lower",
+        "negacao": false,
+        "sinal": -1,
+        "trecho": "at a lower cost"
+       }
+      ]
+     },
+     {
+      "paragrafo": 10,
+      "H": 0,
+      "D": 0,
+      "rotulo": 0,
+      "pares": []
+     },
+     {
+      "paragrafo": 11,
+      "H": 0,
+      "D": 0,
+      "rotulo": 0,
+      "pares": []
+     },
+     {
+      "paragrafo": 12,
+      "H": 1,
+      "D": 0,
+      "rotulo": 1,
+      "pares": [
+       {
+        "termo": "asymmetry",
+        "grupo": "riscos",
+        "modificador": "upward",
+        "negacao": false,
+        "sinal": 1,
+        "trecho": "with an upward asymmetry"
+       }
+      ]
+     },
+     {
+      "paragrafo": 13,
+      "H": 0,
+      "D": 0,
+      "rotulo": 0,
+      "pares": []
+     },
+     {
+      "paragrafo": 14,
+      "H": 0,
+      "D": 1,
+      "rotulo": -1,
+      "pares": [
+       {
+        "termo": "inflation",
+        "grupo": "precos",
+        "modificador": "disinflation",
+        "negacao": false,
+        "sinal": -1,
+        "trecho": "in the disinflation process inflation is it"
+       }
+      ]
+     },
+     {
+      "paragrafo": 15,
+      "H": 0,
+      "D": 0,
+      "rotulo": 0,
+      "pares": []
+     },
+     {
+      "paragrafo": 16,
+      "H": 1,
+      "D": 0,
+      "rotulo": 1,
+      "pares": [
+       {
+        "termo": "risks",
+        "grupo": "riscos",
+        "modificador": "upside",
+        "negacao": false,
+        "sinal": 1,
+        "trecho": "with asymmetric upside risks to prices"
+       }
+      ]
+     },
+     {
+      "paragrafo": 17,
+      "H": 0,
+      "D": 0,
+      "rotulo": 0,
+      "pares": []
+     },
+     {
+      "paragrafo": 18,
+      "H": 2,
+      "D": 0,
+      "rotulo": 1,
+      "pares": [
+       {
+        "termo": "expectations",
+        "grupo": "precos",
+        "modificador": "deanchoring",
+        "negacao": false,
+        "sinal": 1,
+        "trecho": "heightened uncertainty deanchoring of expectations and elevated"
+       },
+       {
+        "termo": "risks",
+        "grupo": "riscos",
+        "modificador": "elevated",
+        "negacao": false,
+        "sinal": 1,
+        "trecho": "expectations and elevated risks surrounding the"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "reuniao": 281,
+   "H": 13,
+   "D": 9,
+   "indice": 0.18181818181818182,
+   "saldo": 2,
+   "versao": "dicionario-tom-v3 (27/11/2026)",
+   "fonte": "Banco Central, Copom minutes 281 (PDF); dicionário dicionario-tom-v3 (27/11/2026)",
+   "paragrafos": [
+    {
+     "paragrafo": 1,
+     "H": 0,
+     "D": 0,
+     "rotulo": 0,
+     "pares": []
+    },
+    {
+     "paragrafo": 2,
+     "H": 1,
+     "D": 4,
+     "rotulo": -1,
+     "pares": [
+      {
+       "termo": "activity",
+       "grupo": "atividade",
+       "modificador": "moderation",
+       "negacao": false,
+       "sinal": -1,
+       "trecho": "a gradual moderation of economic activity particularly in"
+      },
+      {
+       "termo": "labor",
+       "grupo": "atividade",
+       "modificador": "tight",
+       "negacao": false,
+       "sinal": 1,
+       "trecho": "and a tight labor market"
+      },
+      {
+       "termo": "inflation",
+       "grupo": "precos",
+       "modificador": "decelerated",
+       "negacao": false,
+       "sinal": -1,
+       "trecho": "average underlying inflation measures decelerated falling below"
+      },
+      {
+       "termo": "inflation",
+       "grupo": "precos",
+       "modificador": "falling",
+       "negacao": false,
+       "sinal": -1,
+       "trecho": "average underlying inflation measures decelerated falling below the"
+      },
+      {
+       "termo": "inflation",
+       "grupo": "precos",
+       "modificador": "below",
+       "negacao": false,
+       "sinal": -1,
+       "trecho": "average underlying inflation measures decelerated falling below the upper"
+      }
+     ]
+    },
+    {
+     "paragrafo": 3,
+     "H": 1,
+     "D": 0,
+     "rotulo": 1,
+     "pares": [
+      {
+       "termo": "inflation",
+       "grupo": "precos",
+       "modificador": "above",
+       "negacao": false,
+       "sinal": 1,
+       "trecho": "survey remained above the inflation target and"
+      }
+     ]
+    },
+    {
+     "paragrafo": 4,
+     "H": 0,
+     "D": 0,
+     "rotulo": 0,
+     "pares": []
+    },
+    {
+     "paragrafo": 5,
+     "H": 0,
+     "D": 1,
+     "rotulo": -1,
+     "pares": [
+      {
+       "termo": "demand",
+       "grupo": "atividade",
+       "modificador": "slowdown",
+       "negacao": false,
+       "sinal": -1,
+       "trecho": "the aggregate demand slowdown is an"
+      }
+     ]
+    },
+    {
+     "paragrafo": 6,
+     "H": 1,
+     "D": 1,
+     "rotulo": 0,
+     "pares": [
+      {
+       "termo": "growth",
+       "grupo": "atividade",
+       "modificador": "deceleration",
+       "negacao": false,
+       "sinal": -1,
+       "trecho": "scenario of deceleration in economic growth amid a"
+      },
+      {
+       "termo": "growth",
+       "grupo": "atividade",
+       "modificador": "tight",
+       "negacao": false,
+       "sinal": 1,
+       "trecho": "in economic growth amid a tight monetary policy"
+      }
+     ]
+    },
+    {
+     "paragrafo": 7,
+     "H": 0,
+     "D": 0,
+     "rotulo": 0,
+     "pares": []
+    },
+    {
+     "paragrafo": 8,
+     "H": 0,
+     "D": 0,
+     "rotulo": 0,
+     "pares": []
+    },
+    {
+     "paragrafo": 9,
+     "H": 1,
+     "D": 1,
+     "rotulo": 0,
+     "pares": [
+      {
+       "termo": "inflation",
+       "grupo": "precos",
+       "modificador": "decline",
+       "negacao": false,
+       "sinal": -1,
+       "trecho": "indicate a decline in consumer inflation both in"
+      },
+      {
+       "termo": "price",
+       "grupo": "precos",
+       "modificador": "accelerated",
+       "negacao": false,
+       "sinal": 1,
+       "trecho": "prints producer price changes accelerated for both"
+      }
+     ]
+    },
+    {
+     "paragrafo": 10,
+     "H": 5,
+     "D": 1,
+     "rotulo": 1,
+     "pares": [
+      {
+       "termo": "inflation",
+       "grupo": "precos",
+       "modificador": "above",
+       "negacao": false,
+       "sinal": 1,
+       "trecho": "agents remain above the inflation target in"
+      },
+      {
+       "termo": "activity",
+       "grupo": "atividade",
+       "modificador": "higher",
+       "negacao": false,
+       "sinal": 1,
+       "trecho": "of economic activity over time is higher in environments"
+      },
+      {
+       "termo": "expectations",
+       "grupo": "precos",
+       "modificador": "deanchored",
+       "negacao": false,
+       "sinal": 1,
+       "trecho": "environments with deanchored expectations"
+      },
+      {
+       "termo": "inflation",
+       "grupo": "precos",
+       "modificador": "deanchoring",
+       "negacao": false,
+       "sinal": 1,
+       "trecho": "monitoring the deanchoring of longer-term inflation expectations and"
+      },
+      {
+       "termo": "cost",
+       "grupo": "precos",
+       "modificador": "lower",
+       "negacao": false,
+       "sinal": -1,
+       "trecho": "at a lower cost"
+      },
+      {
+       "termo": "expectations",
+       "grupo": "precos",
+       "modificador": "deanchored",
+       "negacao": false,
+       "sinal": 1,
+       "trecho": "environment of deanchored expectations as currently"
+      }
+     ]
+    },
+    {
+     "paragrafo": 11,
+     "H": 0,
+     "D": 0,
+     "rotulo": 0,
+     "pares": []
+    },
+    {
+     "paragrafo": 12,
+     "H": 0,
+     "D": 0,
+     "rotulo": 0,
+     "pares": []
+    },
+    {
+     "paragrafo": 13,
+     "H": 1,
+     "D": 0,
+     "rotulo": 1,
+     "pares": [
+      {
+       "termo": "asymmetry",
+       "grupo": "riscos",
+       "modificador": "upward",
+       "negacao": false,
+       "sinal": 1,
+       "trecho": "with an upward asymmetry"
+      }
+     ]
+    },
+    {
+     "paragrafo": 14,
+     "H": 0,
+     "D": 0,
+     "rotulo": 0,
+     "pares": []
+    },
+    {
+     "paragrafo": 15,
+     "H": 0,
+     "D": 1,
+     "rotulo": -1,
+     "pares": [
+      {
+       "termo": "inflation",
+       "grupo": "precos",
+       "modificador": "disinflation",
+       "negacao": false,
+       "sinal": -1,
+       "trecho": "in the disinflation process inflation is still"
+      }
+     ]
+    },
+    {
+     "paragrafo": 16,
+     "H": 0,
+     "D": 0,
+     "rotulo": 0,
+     "pares": []
+    },
+    {
+     "paragrafo": 17,
+     "H": 1,
+     "D": 0,
+     "rotulo": 1,
+     "pares": [
+      {
+       "termo": "risks",
+       "grupo": "riscos",
+       "modificador": "upside",
+       "negacao": false,
+       "sinal": 1,
+       "trecho": "with asymmetric upside risks to prices"
+      }
+     ]
+    },
+    {
+     "paragrafo": 18,
+     "H": 0,
+     "D": 0,
+     "rotulo": 0,
+     "pares": []
+    },
+    {
+     "paragrafo": 19,
+     "H": 2,
+     "D": 0,
+     "rotulo": 1,
+     "pares": [
+      {
+       "termo": "expectations",
+       "grupo": "precos",
+       "modificador": "deanchoring",
+       "negacao": false,
+       "sinal": 1,
+       "trecho": "heightened uncertainty deanchoring of expectations and elevated"
+      },
+      {
+       "termo": "risks",
+       "grupo": "riscos",
+       "modificador": "elevated",
+       "negacao": false,
+       "sinal": 1,
+       "trecho": "expectations and elevated risks surrounding the"
+      }
+     ]
+    }
+   ],
+   "saldo_manual": -1,
+   "novo": {
+    "H": 5,
+    "D": 7,
+    "indice": -0.16666666666666666,
+    "saldo": 0,
+    "paragrafos": [
+     {
+      "paragrafo": 1,
+      "H": 0,
+      "D": 0,
+      "rotulo": 0,
+      "pares": []
+     },
+     {
+      "paragrafo": 2,
+      "H": 1,
+      "D": 4,
+      "rotulo": -1,
+      "pares": [
+       {
+        "termo": "activity",
+        "grupo": "atividade",
+        "modificador": "moderation",
+        "negacao": false,
+        "sinal": -1,
+        "trecho": "a gradual moderation of economic activity particularly in"
+       },
+       {
+        "termo": "labor",
+        "grupo": "atividade",
+        "modificador": "tight",
+        "negacao": false,
+        "sinal": 1,
+        "trecho": "and a tight labor market"
+       },
+       {
+        "termo": "inflation",
+        "grupo": "precos",
+        "modificador": "decelerated",
+        "negacao": false,
+        "sinal": -1,
+        "trecho": "average underlying inflation measures decelerated falling below"
+       },
+       {
+        "termo": "inflation",
+        "grupo": "precos",
+        "modificador": "falling",
+        "negacao": false,
+        "sinal": -1,
+        "trecho": "average underlying inflation measures decelerated falling below the"
+       },
+       {
+        "termo": "inflation",
+        "grupo": "precos",
+        "modificador": "below",
+        "negacao": false,
+        "sinal": -1,
+        "trecho": "average underlying inflation measures decelerated falling below the upper"
+       }
+      ]
+     },
+     {
+      "paragrafo": 3,
+      "H": 1,
+      "D": 0,
+      "rotulo": 1,
+      "pares": [
+       {
+        "termo": "inflation",
+        "grupo": "precos",
+        "modificador": "above",
+        "negacao": false,
+        "sinal": 1,
+        "trecho": "survey remained above the inflation target and"
+       }
+      ]
+     },
+     {
+      "paragrafo": 4,
+      "H": 0,
+      "D": 0,
+      "rotulo": 0,
+      "pares": []
+     },
+     {
+      "paragrafo": 5,
+      "H": 0,
+      "D": 0,
+      "rotulo": 0,
+      "pares": []
+     },
+     {
+      "paragrafo": 6,
+      "H": 1,
+      "D": 1,
+      "rotulo": 0,
+      "pares": [
+       {
+        "termo": "growth",
+        "grupo": "atividade",
+        "modificador": "deceleration",
+        "negacao": false,
+        "sinal": -1,
+        "trecho": "scenario of deceleration in economic growth amid a"
+       },
+       {
+        "termo": "growth",
+        "grupo": "atividade",
+        "modificador": "tight",
+        "negacao": false,
+        "sinal": 1,
+        "trecho": "in economic growth amid a tight monetary policy"
+       }
+      ]
+     },
+     {
+      "paragrafo": 7,
+      "H": 0,
+      "D": 0,
+      "rotulo": 0,
+      "pares": []
+     },
+     {
+      "paragrafo": 8,
+      "H": 0,
+      "D": 0,
+      "rotulo": 0,
+      "pares": []
+     },
+     {
+      "paragrafo": 9,
+      "H": 1,
+      "D": 1,
+      "rotulo": 0,
+      "pares": [
+       {
+        "termo": "inflation",
+        "grupo": "precos",
+        "modificador": "decline",
+        "negacao": false,
+        "sinal": -1,
+        "trecho": "indicate a decline in consumer inflation both in"
+       },
+       {
+        "termo": "price",
+        "grupo": "precos",
+        "modificador": "accelerated",
+        "negacao": false,
+        "sinal": 1,
+        "trecho": "prints producer price changes accelerated for both"
+       }
+      ]
+     },
+     {
+      "paragrafo": 10,
+      "H": 1,
+      "D": 0,
+      "rotulo": 1,
+      "pares": [
+       {
+        "termo": "inflation",
+        "grupo": "precos",
+        "modificador": "deanchoring",
+        "negacao": false,
+        "sinal": 1,
+        "trecho": "monitoring the deanchoring of longer-term inflation expectations and"
+       }
+      ]
+     },
+     {
+      "paragrafo": 11,
+      "H": 0,
+      "D": 0,
+      "rotulo": 0,
+      "pares": []
+     },
+     {
+      "paragrafo": 12,
+      "H": 0,
+      "D": 0,
+      "rotulo": 0,
+      "pares": []
+     },
+     {
+      "paragrafo": 13,
+      "H": 0,
+      "D": 0,
+      "rotulo": 0,
+      "pares": []
+     },
+     {
+      "paragrafo": 14,
+      "H": 0,
+      "D": 0,
+      "rotulo": 0,
+      "pares": []
+     },
+     {
+      "paragrafo": 15,
+      "H": 0,
+      "D": 1,
+      "rotulo": -1,
+      "pares": [
+       {
+        "termo": "inflation",
+        "grupo": "precos",
+        "modificador": "disinflation",
+        "negacao": false,
+        "sinal": -1,
+        "trecho": "in the disinflation process inflation is still"
+       }
+      ]
+     },
+     {
+      "paragrafo": 16,
+      "H": 0,
+      "D": 0,
+      "rotulo": 0,
+      "pares": []
+     },
+     {
+      "paragrafo": 17,
+      "H": 0,
+      "D": 0,
+      "rotulo": 0,
+      "pares": []
+     },
+     {
+      "paragrafo": 18,
+      "H": 0,
+      "D": 0,
+      "rotulo": 0,
+      "pares": []
+     },
+     {
+      "paragrafo": 19,
+      "H": 0,
+      "D": 0,
+      "rotulo": 0,
+      "pares": []
+     }
+    ]
+   }
+  },
+  {
+   "reuniao": 282,
+   "H": 18,
+   "D": 10,
+   "indice": 0.2857142857142857,
+   "saldo": 2,
+   "versao": "dicionario-tom-v3 (27/11/2026)",
+   "fonte": "Banco Central, Copom minutes 282 (PDF); dicionário dicionario-tom-v3 (27/11/2026)",
+   "paragrafos": [
+    {
+     "paragrafo": 1,
+     "H": 0,
+     "D": 0,
+     "rotulo": 0,
+     "pares": []
+    },
+    {
+     "paragrafo": 2,
+     "H": 3,
+     "D": 1,
+     "rotulo": 1,
+     "pares": [
+      {
+       "termo": "activity",
+       "grupo": "atividade",
+       "modificador": "moderation",
+       "negacao": false,
+       "sinal": -1,
+       "trecho": "more pronounced moderation of economic activity particularly in"
+      },
+      {
+       "termo": "labor",
+       "grupo": "atividade",
+       "modificador": "resilient",
+       "negacao": false,
+       "sinal": 1,
+       "trecho": "the labor market remains resilient albeit showing"
+      },
+      {
+       "termo": "inflation",
+       "grupo": "precos",
+       "modificador": "accelerated",
+       "negacao": false,
+       "sinal": 1,
+       "trecho": "average underlying inflation measures accelerated placed above"
+      },
+      {
+       "termo": "inflation",
+       "grupo": "precos",
+       "modificador": "above",
+       "negacao": false,
+       "sinal": 1,
+       "trecho": "average underlying inflation measures accelerated placed above the upper"
+      }
+     ]
+    },
+    {
+     "paragrafo": 3,
+     "H": 0,
+     "D": 0,
+     "rotulo": 0,
+     "pares": []
+    },
+    {
+     "paragrafo": 4,
+     "H": 0,
+     "D": 0,
+     "rotulo": 0,
+     "pares": []
+    },
+    {
+     "paragrafo": 5,
+     "H": 0,
+     "D": 2,
+     "rotulo": -1,
+     "pares": [
+      {
+       "termo": "activity",
+       "grupo": "atividade",
+       "modificador": "moderation",
+       "negacao": false,
+       "sinal": -1,
+       "trecho": "that the moderation of domestic economic activity as evidenced"
+      },
+      {
+       "termo": "demand",
+       "grupo": "atividade",
+       "modificador": "slowdown",
+       "negacao": false,
+       "sinal": -1,
+       "trecho": "the aggregate demand slowdown is an"
+      }
+     ]
+    },
+    {
+     "paragrafo": 6,
+     "H": 0,
+     "D": 0,
+     "rotulo": 0,
+     "pares": []
+    },
+    {
+     "paragrafo": 7,
+     "H": 0,
+     "D": 0,
+     "rotulo": 0,
+     "pares": []
+    },
+    {
+     "paragrafo": 8,
+     "H": 2,
+     "D": 0,
+     "rotulo": 1,
+     "pares": [
+      {
+       "termo": "inflation",
+       "grupo": "precos",
+       "modificador": "acceleration",
+       "negacao": false,
+       "sinal": 1,
+       "trecho": "showed an acceleration in consumer inflation both in"
+      },
+      {
+       "termo": "price",
+       "grupo": "precos",
+       "modificador": "accelerated",
+       "negacao": false,
+       "sinal": 1,
+       "trecho": "prints producer price changes accelerated for both"
+      }
+     ]
+    },
+    {
+     "paragrafo": 9,
+     "H": 6,
+     "D": 1,
+     "rotulo": 1,
+     "pares": [
+      {
+       "termo": "inflation",
+       "grupo": "precos",
+       "modificador": "risen",
+       "negacao": false,
+       "sinal": 1,
+       "trecho": "agents have risen remaining above the inflation target in"
+      },
+      {
+       "termo": "inflation",
+       "grupo": "precos",
+       "modificador": "above",
+       "negacao": false,
+       "sinal": 1,
+       "trecho": "risen remaining above the inflation target in"
+      },
+      {
+       "termo": "activity",
+       "grupo": "atividade",
+       "modificador": "higher",
+       "negacao": false,
+       "sinal": 1,
+       "trecho": "of economic activity over time is higher in environments"
+      },
+      {
+       "termo": "expectations",
+       "grupo": "precos",
+       "modificador": "deanchored",
+       "negacao": false,
+       "sinal": 1,
+       "trecho": "environments with deanchored expectations"
+      },
+      {
+       "termo": "inflation",
+       "grupo": "precos",
+       "modificador": "deanchoring",
+       "negacao": false,
+       "sinal": 1,
+       "trecho": "monitoring the deanchoring of longer-term inflation expectations and"
+      },
+      {
+       "termo": "cost",
+       "grupo": "precos",
+       "modificador": "lower",
+       "negacao": false,
+       "sinal": -1,
+       "trecho": "at a lower cost"
+      },
+      {
+       "termo": "expectations",
+       "grupo": "precos",
+       "modificador": "deanchored",
+       "negacao": false,
+       "sinal": 1,
+       "trecho": "environment of deanchored expectations as currently"
+      }
+     ]
+    },
+    {
+     "paragrafo": 10,
+     "H": 3,
+     "D": 4,
+     "rotulo": -1,
+     "pares": [
+      {
+       "termo": "inflation",
+       "grupo": "precos",
+       "modificador": "higher",
+       "negacao": false,
+       "sinal": 1,
+       "trecho": "characterized by higher inflation expectations and"
+      },
+      {
+       "termo": "growth",
+       "grupo": "atividade",
+       "modificador": "lower",
+       "negacao": false,
+       "sinal": -1,
+       "trecho": "expectations and lower growth projections reflects"
+      },
+      {
+       "termo": "demand",
+       "grupo": "atividade",
+       "modificador": "deceleration",
+       "negacao": false,
+       "sinal": -1,
+       "trecho": "a greater deceleration of aggregate demand with gdp"
+      },
+      {
+       "termo": "growth",
+       "grupo": "atividade",
+       "modificador": "below",
+       "negacao": false,
+       "sinal": -1,
+       "trecho": "with gdp growth projections below potential output"
+      },
+      {
+       "termo": "risk",
+       "grupo": "riscos",
+       "modificador": "reduction",
+       "negacao": false,
+       "sinal": -1,
+       "trecho": "of a reduction in the risk that these"
+      },
+      {
+       "termo": "inflationary",
+       "grupo": "precos",
+       "modificador": "persistent",
+       "negacao": false,
+       "sinal": 1,
+       "trecho": "generate more persistent inflationary pressures"
+      },
+      {
+       "termo": "inflationary",
+       "grupo": "precos",
+       "modificador": "pressures",
+       "negacao": false,
+       "sinal": 1,
+       "trecho": "more persistent inflationary pressures"
+      }
+     ]
+    },
+    {
+     "paragrafo": 11,
+     "H": 0,
+     "D": 0,
+     "rotulo": 0,
+     "pares": []
+    },
+    {
+     "paragrafo": 12,
+     "H": 0,
+     "D": 0,
+     "rotulo": 0,
+     "pares": []
+    },
+    {
+     "paragrafo": 13,
+     "H": 2,
+     "D": 0,
+     "rotulo": 1,
+     "pares": [
+      {
+       "termo": "asymmetry",
+       "grupo": "riscos",
+       "modificador": "upward",
+       "negacao": false,
+       "sinal": 1,
+       "trecho": "with an upward asymmetry"
+      },
+      {
+       "termo": "inflation",
+       "grupo": "precos",
+       "modificador": "resilience",
+       "negacao": false,
+       "sinal": 1,
+       "trecho": "expected resilience of services inflation due to"
+      }
+     ]
+    },
+    {
+     "paragrafo": 14,
+     "H": 0,
+     "D": 0,
+     "rotulo": 0,
+     "pares": []
+    },
+    {
+     "paragrafo": 15,
+     "H": 0,
+     "D": 1,
+     "rotulo": -1,
+     "pares": [
+      {
+       "termo": "inflation",
+       "grupo": "precos",
+       "modificador": "disinflation",
+       "negacao": false,
+       "sinal": -1,
+       "trecho": "in the disinflation process inflation is still"
+      }
+     ]
+    },
+    {
+     "paragrafo": 16,
+     "H": 0,
+     "D": 0,
+     "rotulo": 0,
+     "pares": []
+    },
+    {
+     "paragrafo": 17,
+     "H": 0,
+     "D": 0,
+     "rotulo": 0,
+     "pares": []
+    },
+    {
+     "paragrafo": 18,
+     "H": 2,
+     "D": 1,
+     "rotulo": 1,
+     "pares": [
+      {
+       "termo": "rate",
+       "grupo": "juros",
+       "modificador": "increase",
+       "negacao": false,
+       "sinal": 1,
+       "trecho": "contractionary selic rate a significant increase in uncertainty"
+      },
+      {
+       "termo": "inflation",
+       "grupo": "precos",
+       "modificador": "higher",
+       "negacao": false,
+       "sinal": 1,
+       "trecho": "reference scenario higher inflation expectations and"
+      },
+      {
+       "termo": "activity",
+       "grupo": "atividade",
+       "modificador": "deceleration",
+       "negacao": false,
+       "sinal": -1,
+       "trecho": "more pronounced deceleration of domestic economic activity presents a"
+      }
+     ]
+    }
+   ],
+   "saldo_manual": 3,
+   "novo": {
+    "H": 12,
+    "D": 7,
+    "indice": 0.2631578947368421,
+    "saldo": 3,
+    "paragrafos": [
+     {
+      "paragrafo": 1,
+      "H": 0,
+      "D": 0,
+      "rotulo": 0,
+      "pares": []
+     },
+     {
+      "paragrafo": 2,
+      "H": 3,
+      "D": 1,
+      "rotulo": 1,
+      "pares": [
+       {
+        "termo": "activity",
+        "grupo": "atividade",
+        "modificador": "moderation",
+        "negacao": false,
+        "sinal": -1,
+        "trecho": "more pronounced moderation of economic activity particularly in"
+       },
+       {
+        "termo": "labor",
+        "grupo": "atividade",
+        "modificador": "resilient",
+        "negacao": false,
+        "sinal": 1,
+        "trecho": "the labor market remains resilient albeit showing"
+       },
+       {
+        "termo": "inflation",
+        "grupo": "precos",
+        "modificador": "accelerated",
+        "negacao": false,
+        "sinal": 1,
+        "trecho": "average underlying inflation measures accelerated placed above"
+       },
+       {
+        "termo": "inflation",
+        "grupo": "precos",
+        "modificador": "above",
+        "negacao": false,
+        "sinal": 1,
+        "trecho": "average underlying inflation measures accelerated placed above the upper"
+       }
+      ]
+     },
+     {
+      "paragrafo": 3,
+      "H": 0,
+      "D": 0,
+      "rotulo": 0,
+      "pares": []
+     },
+     {
+      "paragrafo": 4,
+      "H": 0,
+      "D": 0,
+      "rotulo": 0,
+      "pares": []
+     },
+     {
+      "paragrafo": 5,
+      "H": 0,
+      "D": 1,
+      "rotulo": -1,
+      "pares": [
+       {
+        "termo": "activity",
+        "grupo": "atividade",
+        "modificador": "moderation",
+        "negacao": false,
+        "sinal": -1,
+        "trecho": "that the moderation of domestic economic activity as evidenced"
+       }
+      ]
+     },
+     {
+      "paragrafo": 6,
+      "H": 0,
+      "D": 0,
+      "rotulo": 0,
+      "pares": []
+     },
+     {
+      "paragrafo": 7,
+      "H": 0,
+      "D": 0,
+      "rotulo": 0,
+      "pares": []
+     },
+     {
+      "paragrafo": 8,
+      "H": 1,
+      "D": 0,
+      "rotulo": 1,
+      "pares": [
+       {
+        "termo": "inflation",
+        "grupo": "precos",
+        "modificador": "acceleration",
+        "negacao": false,
+        "sinal": 1,
+        "trecho": "showed an acceleration in consumer inflation both in"
+       }
+      ]
+     },
+     {
+      "paragrafo": 9,
+      "H": 2,
+      "D": 0,
+      "rotulo": 1,
+      "pares": [
+       {
+        "termo": "inflation",
+        "grupo": "precos",
+        "modificador": "risen",
+        "negacao": false,
+        "sinal": 1,
+        "trecho": "agents have risen remaining above the inflation target in"
+       },
+       {
+        "termo": "inflation",
+        "grupo": "precos",
+        "modificador": "above",
+        "negacao": false,
+        "sinal": 1,
+        "trecho": "risen remaining above the inflation target in"
+       }
+      ]
+     },
+     {
+      "paragrafo": 10,
+      "H": 3,
+      "D": 4,
+      "rotulo": -1,
+      "pares": [
+       {
+        "termo": "inflation",
+        "grupo": "precos",
+        "modificador": "higher",
+        "negacao": false,
+        "sinal": 1,
+        "trecho": "characterized by higher inflation expectations and"
+       },
+       {
+        "termo": "growth",
+        "grupo": "atividade",
+        "modificador": "lower",
+        "negacao": false,
+        "sinal": -1,
+        "trecho": "expectations and lower growth projections reflects"
+       },
+       {
+        "termo": "demand",
+        "grupo": "atividade",
+        "modificador": "deceleration",
+        "negacao": false,
+        "sinal": -1,
+        "trecho": "a greater deceleration of aggregate demand with gdp"
+       },
+       {
+        "termo": "growth",
+        "grupo": "atividade",
+        "modificador": "below",
+        "negacao": false,
+        "sinal": -1,
+        "trecho": "with gdp growth projections below potential output"
+       },
+       {
+        "termo": "risk",
+        "grupo": "riscos",
+        "modificador": "reduction",
+        "negacao": false,
+        "sinal": -1,
+        "trecho": "of a reduction in the risk that these"
+       },
+       {
+        "termo": "inflationary",
+        "grupo": "precos",
+        "modificador": "persistent",
+        "negacao": false,
+        "sinal": 1,
+        "trecho": "generate more persistent inflationary pressures"
+       },
+       {
+        "termo": "inflationary",
+        "grupo": "precos",
+        "modificador": "pressures",
+        "negacao": false,
+        "sinal": 1,
+        "trecho": "more persistent inflationary pressures"
+       }
+      ]
+     },
+     {
+      "paragrafo": 11,
+      "H": 0,
+      "D": 0,
+      "rotulo": 0,
+      "pares": []
+     },
+     {
+      "paragrafo": 12,
+      "H": 0,
+      "D": 0,
+      "rotulo": 0,
+      "pares": []
+     },
+     {
+      "paragrafo": 13,
+      "H": 1,
+      "D": 0,
+      "rotulo": 1,
+      "pares": [
+       {
+        "termo": "inflation",
+        "grupo": "precos",
+        "modificador": "resilience",
+        "negacao": false,
+        "sinal": 1,
+        "trecho": "expected resilience of services inflation due to"
+       }
+      ]
+     },
+     {
+      "paragrafo": 14,
+      "H": 0,
+      "D": 0,
+      "rotulo": 0,
+      "pares": []
+     },
+     {
+      "paragrafo": 15,
+      "H": 0,
+      "D": 0,
+      "rotulo": 0,
+      "pares": []
+     },
+     {
+      "paragrafo": 16,
+      "H": 0,
+      "D": 0,
+      "rotulo": 0,
+      "pares": []
+     },
+     {
+      "paragrafo": 17,
+      "H": 0,
+      "D": 0,
+      "rotulo": 0,
+      "pares": []
+     },
+     {
+      "paragrafo": 18,
+      "H": 2,
+      "D": 1,
+      "rotulo": 1,
+      "pares": [
+       {
+        "termo": "rate",
+        "grupo": "juros",
+        "modificador": "increase",
+        "negacao": false,
+        "sinal": 1,
+        "trecho": "contractionary selic rate a significant increase in uncertainty"
+       },
+       {
+        "termo": "inflation",
+        "grupo": "precos",
+        "modificador": "higher",
+        "negacao": false,
+        "sinal": 1,
+        "trecho": "reference scenario higher inflation expectations and"
+       },
+       {
+        "termo": "activity",
+        "grupo": "atividade",
+        "modificador": "deceleration",
+        "negacao": false,
+        "sinal": -1,
+        "trecho": "more pronounced deceleration of domestic economic activity presents a"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

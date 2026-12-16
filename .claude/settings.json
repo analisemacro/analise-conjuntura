@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python inflacao/*)",
+      "Bash(python mercado-de-trabalho/*)",
+      "Bash(quarto render *)",
+      "Bash(quarto typst *)",
+      "PowerShell(python inflacao/*)",
+      "PowerShell(python mercado-de-trabalho/*)",
+      "PowerShell(quarto render *)",
+      "PowerShell(quarto typst *)",
+      "Bash(python conjuntura/*)",
+      "PowerShell(python conjuntura/*)",
+      "Write(saida/conjuntura/**)",
+      "Edit(saida/conjuntura/**)"
+    ]
+  }
+}

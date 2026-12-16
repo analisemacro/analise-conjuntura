@@ -1,0 +1,47 @@
+/* Paleta da skill graficos-conjuntura: navy, ciano, âmbar, cinza, grade, branco */
+:root {
+  --navy: #1c2d4f;
+  --ciano: #18a0d7;
+  --ambar: #f59e0b;
+  --cinza: #64748b;
+  --grade: #dbe6f0;
+  --verde: #15803d;     /* só nas tabelas: taxa positiva */
+  --vermelho: #b91c1c;  /* só nas tabelas: taxa negativa */
+}
+
+body { color: var(--navy); background: #ffffff; font-family: Arial, Helvetica, sans-serif; }
+.logo-am { display: block; height: 52px; margin: 0.5rem 0 1.2rem 0; }
+h1.title { color: var(--navy); font-weight: 700; }
+.subtitle { color: var(--cinza); }
+.quarto-title-meta-heading, .quarto-title-meta-contents { color: var(--cinza); }
+h2 { color: var(--navy); border-bottom: 2px solid var(--grade); padding-bottom: 0.3rem; margin-top: 2.2rem; }
+a, a:visited { color: var(--ciano); }
+#TOC .nav-link.active, #TOC a.active { color: var(--ciano); border-left-color: var(--ciano); }
+#TOC .nav-link { color: var(--cinza); }
+table { font-size: 0.92rem; }
+thead th { color: var(--navy); border-bottom: 2px solid var(--navy) !important; }
+tbody td { color: var(--navy); border-color: var(--grade) !important; }
+caption, .table-caption { color: var(--cinza); caption-side: top; }
+ul li::marker { color: var(--ciano); }
+.sidebar nav[role="doc-toc"] ul > li > a.active,
+.sidebar nav[role="doc-toc"] ul > li > ul > li > a.active { color: var(--ciano) !important; border-left-color: var(--ciano) !important; }
+.sidebar nav[role="doc-toc"] ul > li > a { color: var(--cinza); }
+.logo-am { height: 44px; }
+
+/* Tabelas de conjuntura (montar.py -> relatorio.qmd) */
+.tab-conj { margin: 1.2rem 0 1.8rem 0; }
+.tab-titulo { font-weight: 700; color: var(--navy); font-size: 0.95rem; margin: 0 0 0.4rem 0; }
+.tab-conj table { width: auto; min-width: 60%; border-collapse: collapse;
+  border-top: 2px solid var(--navy); border-bottom: 2px solid var(--navy); font-size: 0.92rem; }
+.tab-conj th { color: var(--navy); font-weight: 700; padding: 0.4rem 0.9rem;
+  border-bottom: 1px solid var(--navy) !important; }
+.tab-conj td { color: var(--navy); padding: 0.32rem 0.9rem; border-bottom: 1px solid var(--grade); }
+.tab-conj .txt { text-align: left; white-space: nowrap; }
+.tab-conj .num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.tab-conj td.pos { color: var(--verde); }
+.tab-conj td.neg { color: var(--vermelho); }
+.tab-conj tr.total td { font-weight: 700; }
+.tab-conj tr.total.primeiro td { border-top: 1.5px solid var(--navy); }
+.tab-fonte { font-size: 0.8rem; color: var(--cinza); margin: 0.35rem 0 0 0; }
+
+.tab-conj .txtl { text-align: left; white-space: normal; vertical-align: top; min-width: 14rem; }

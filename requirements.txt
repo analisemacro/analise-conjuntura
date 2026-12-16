@@ -1,0 +1,10 @@
+# Cadeia do /relatorio-do-mes (inflação, mercado de trabalho, conjuntura), versões testadas
+requests==2.34.2
+matplotlib==3.11.2
+pandas==2.2.3
+# o Quarto executa a célula Python do relatório pelo Jupyter
+jupyter==1.1.1
+nbclient==0.11.0
+nbformat==5.11.1
+ipykernel==7.4.0
+PyYAML==6.0.3
