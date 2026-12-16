@@ -4,7 +4,7 @@ Junta os relatórios dos especialistas num relatório de conjuntura do mês. Nã
 
 ## Como é chamado
 
-Pelo comando `/relatorio-do-mes` (`.claude/commands/relatorio-do-mes.md`), que roda os especialistas `inflacao` e `mercado-de-trabalho` ao mesmo tempo, escreve a abertura e chama `juntar.py`.
+Pelo comando `/relatorio-do-mes` (`.claude/skills/relatorio-do-mes/SKILL.md`), que roda os especialistas `inflacao` e `mercado-de-trabalho` ao mesmo tempo, escreve a abertura e chama `juntar.py`.
 
 ## Tools do bloco
 

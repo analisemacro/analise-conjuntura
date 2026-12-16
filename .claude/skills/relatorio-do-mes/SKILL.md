@@ -1,4 +1,5 @@
 ---
+name: relatorio-do-mes
 description: Gera o relatório de conjuntura do mês (inflação e mercado de trabalho) em saida/conjuntura/, em HTML e PDF, sem perguntas.
 allowed-tools: Agent, Read, Write(saida/conjuntura/**), Bash(python conjuntura/*), Bash(python inflacao/*), Bash(python mercado-de-trabalho/*), Bash(quarto render *), PowerShell(python conjuntura/*)
 ---
