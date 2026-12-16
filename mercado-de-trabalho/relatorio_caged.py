@@ -129,6 +129,10 @@ est_milhoes = [{"mes": r["mes"], "estoque": round(r["estoque"] / 1e6, 3), "fonte
                for r in estoque]
 cp = {r["mes"]: r for r in comp}
 ult = comp[-1]
+_ini3 = c._deslocar(ult["mes"], 2)  # o trimestre móvel vai de t-2 a t
+TRI_ULT = (f"{MESES_EXTENSO[int(_ini3[4:]) - 1]}"
+           + (f" de {_ini3[:4]}" if _ini3[:4] != ult["mes"][:4] else "")
+           + f" a {MESES_EXTENSO[int(ult['mes'][4:]) - 1]} de {ult['mes'][:4]}")
 linhas3 = [[periodo(r), inteiro(r["estoque"]), fmt(r["variacao_12m"]),
             fmt(cp[r["mes"]]["caged"]) if r["mes"] in cp else "–",
             fmt(cp[r["mes"]]["pnad"]) if r["mes"] in cp else "–"] for r in estoque[-6:]]
@@ -141,7 +145,7 @@ sec3 = analise(
     "Estoque", c.estoque_caged, est_milhoes,
     f"Em {ROT}, o estoque de empregos formais era de {inteiro(E['estoque'])} vínculos, com variação "
     f"de {fmt(E['variacao_12m'])}% em 12 meses. Para comparar com a PNAD Contínua, usamos a mesma "
-    f"medida e a mesma janela: no trimestre de julho a setembro de {T[:4]}, a média do estoque do "
+    f"medida e a mesma janela: no trimestre de {TRI_ULT}, a média do estoque do "
     f"CAGED cresceu {fmt(ult['caged'])}% em 12 meses, e os empregados do setor privado com carteira "
     f"da PNAD, {fmt(ult['pnad'])}%. O CAGED conta vínculos declarados pelos empregadores; a PNAD "
     f"conta pessoas, pela entrevista.",

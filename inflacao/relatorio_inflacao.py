@@ -38,6 +38,27 @@ def per(mes: str) -> str:
     return periodo({"mes": mes})
 
 
+def nomes_com(valor: float, chaves) -> str:
+    """Nomes dos núcleos cujo valor, a duas casas como na tabela, é igual a valor."""
+    achados = [t.NUCLEOS[k][1] for k in chaves if round(N[k], 2) == round(valor, 2)]
+    return achados[0] if len(achados) == 1 else ", ".join(achados[:-1]) + " e " + achados[-1]
+
+
+def posicao_teto(v: float, teto: float) -> str:
+    if round(v, 4) == round(teto, 4):
+        return "no teto do intervalo"
+    return "abaixo do teto do intervalo" if v < teto else "acima do teto do intervalo"
+
+
+def lado(v: float, ref: float) -> str:
+    """'acima da', 'abaixo da' ou 'igual à', para comparar com um substantivo feminino."""
+    return "acima da" if v > ref else "abaixo da" if v < ref else "igual à"
+
+
+def mudou(antes: float, depois: float) -> str:
+    return "caiu" if depois < antes else "subiu" if depois > antes else "ficou estável"
+
+
 # ------------------------------------------------------------------ 1. meta
 mt = t.ipca_meta("200601")
 U1 = mt[-1]
@@ -112,8 +133,12 @@ sec2 = analise(
     f"{fmt(sobe['contribuicao'], 2)} p.p. Puxaram para baixo "
     + " e ".join(f"{c['grupo']} ({fmt(c['contribuicao'], 2)} p.p., variação de {fmt(c['variacao'], 2)}%)"
                  for c in cai[::-1])
-    + f". Entre os subitens de maior peso, a gasolina caiu {fmt(S['Gasolina']['variacao'], 2)}% e a "
-    f"energia elétrica residencial {fmt(S['Energia elétrica residencial']['variacao'], 2)}%. A soma das "
+    + ". Entre os subitens de maior peso, "
+    + " e ".join(f"{rotulo} {mudou(0, S[nome]['variacao'])}"
+                 + ("" if S[nome]["variacao"] == 0 else f" {fmt(abs(S[nome]['variacao']), 2)}%")
+                 for nome, rotulo in (("Gasolina", "a gasolina"),
+                                      ("Energia elétrica residencial", "a energia elétrica residencial")))
+    + f". A soma das "
     f"contribuições dá {fmt(fecho['contribuicao'], 4)}, e a diferença para o índice geral, "
     f"{fmt(fecho['diferenca'], 4)} p.p., vem do arredondamento das variações a duas casas; nos 12 meses, "
     f"a maior diferença foi de {fmt(dif_max, 4)} p.p. Somando as contribuições mensais de "
@@ -233,14 +258,18 @@ tab5 = tabela_livre(["Núcleo", "Código SGS", per(NA["mes"]), per(N["mes"]), "V
                     N["fonte"], sinal=[False, False, False, False, True],
                     totais=[9], neutras=list(range(10, len(linhas5))))
 png5 = gn.grafico(nc, GRAF / f"nucleos-{N['mes']}.png")
+
 sec5 = analise(
     "A tendência: núcleos de inflação", t.nucleos_12m, nc,
     f"Os núcleos tiram do IPCA os preços mais voláteis ou reponderam a cesta para mostrar a tendência. "
     f"O Relatório de Política Monetária acompanha a média de cinco deles: EX0, EX3, MS, DP e P55. Em "
     f"{ext(N['mes'])}, essa média acumulava {fmt(N['media5'], 2)}% em 12 meses "
-    f"({fmt(N['media5'], 4)}%, no teto do intervalo) e estava {fmt(N['media5'] - N['meta'], 2)} p.p. "
-    f"acima da meta. Os cinco iam de {fmt(N['min5'], 2)}% (DP) a {fmt(N['max5'], 2)}% (EX0), e nenhum "
-    f"dos nove núcleos ficava abaixo de {fmt(N['min9'], 2)}% (MA). Em um ano, a média caiu de "
+    f"({fmt(N['media5'], 4)}%, {posicao_teto(N['media5'], N['teto'])}, de {fmt(N['teto'], 2)}%) e "
+    f"estava {fmt(abs(N['media5'] - N['meta']), 2)} p.p. {lado(N['media5'], N['meta'])} meta. Os "
+    f"cinco iam de {fmt(N['min5'], 2)}% ({nomes_com(N['min5'], t.NUCLEOS_RPM)}) a "
+    f"{fmt(N['max5'], 2)}% ({nomes_com(N['max5'], t.NUCLEOS_RPM)}), e nenhum dos nove núcleos ficava "
+    f"abaixo de {fmt(N['min9'], 2)}% ({nomes_com(N['min9'], t.NUCLEOS)}). Em um ano, a média "
+    f"{mudou(NA['media5'], N['media5'])} de "
     f"{fmt(NA['media5'], 2)}% para {fmt(N['media5'], 2)}%, mas desde fevereiro oscila entre "
     f"{fmt(min(fev), 2)}% e {fmt(max(fev), 2)}%. Desde janeiro de 2025, ficou acima do teto em "
     f"{n_acima} dos {len(n25)} meses, com pico de {fmt(pico['media5'], 2)}% em {per(pico['mes'])}. Com "
@@ -306,12 +335,16 @@ sec7 = analise(
     "Espalhada ou concentrada: difusão", t.difusao, df,
     f"A difusão é a porcentagem dos subitens do IPCA que subiram no mês, sem os pesos: um nível, que "
     f"não se acumula. Em {ext(DU['mes'])}, {rc['positivos']} dos {rc['subitens_pesquisados']} subitens "
-    f"subiram, {fmt(DU['difusao'], 2)}%, pouco acima da média dos mesmos meses nos dez anos anteriores "
-    f"({fmt(DU['media_mesmo_mes_10a'], 2)}%). Os dois meses anteriores ficaram abaixo das suas médias: "
-    + " e ".join(f"{fmt(r['difusao'], 2)}% em {per(r['mes'])}, contra "
-                 f"{fmt(r['media_mesmo_mes_10a'], 2)}%" for r in ant)
-    + f". A média de 12 meses, {fmt(DU['media_12m'], 2)}%, está abaixo da média desde 2010 "
-    f"({fmt(media_dif, 2)}%): a alta não está mais espalhada que o habitual. Recalculamos o mês com os "
+    f"subiram, {fmt(DU['difusao'], 2)}%, {lado(DU['difusao'], DU['media_mesmo_mes_10a'])} média dos "
+    f"mesmos meses nos dez anos anteriores ({fmt(DU['media_mesmo_mes_10a'], 2)}%). Nos dois meses "
+    f"anteriores, "
+    + " e ".join(f"{per(r['mes'])} ficou {lado(r['difusao'], r['media_mesmo_mes_10a'])} sua média "
+                 f"({fmt(r['difusao'], 2)}%, contra {fmt(r['media_mesmo_mes_10a'], 2)}%)" for r in ant)
+    + f". A média de 12 meses, {fmt(DU['media_12m'], 2)}%, está "
+    f"{lado(DU['media_12m'], media_dif)} média desde 2010 ({fmt(media_dif, 2)}%)"
+    + (": a alta não está mais espalhada que o habitual." if DU["media_12m"] <= media_dif else
+       ": a alta está mais espalhada que o habitual.")
+    + f" Recalculamos o mês com os "
     f"subitens da tabela 7060 do SIDRA e chegamos a {fmt(rc['calculada'], 4)}%; a diferença para o "
     f"SGS, {fmt(rc['diferenca'], 4)} p.p., é arredondamento.",
     PASTA, tabela=tab7, sem_grafico=True, indicador=IND,
