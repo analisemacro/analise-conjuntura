@@ -1,13 +1,13 @@
-"""Envia o relatório de conjuntura do mês pelo Gmail, com o PDF e os gráficos anexos.
+"""Envia o relatório de conjuntura do mês pelo Gmail, com o PDF anexo.
 
-O corpo traz a abertura do relatório. Se o verificador deixou apontamentos, a tabela vai no fim
-do e-mail. Usa o SMTP do Gmail com senha de app, sem conector.
+O corpo é curto e em texto simples: o título, o primeiro parágrafo da abertura e, se o
+verificador deixou apontamentos pendentes, uma linha por apontamento. Usa o SMTP do Gmail com
+senha de app, sem conector.
 
 Variáveis de ambiente (segredos do GitHub):
     GMAIL_USER          conta que envia
     GMAIL_APP_PASSWORD  senha de app dessa conta (16 caracteres)
     EMAIL_DESTINO       destinatários, separados por vírgula
-    LINK_EXECUCAO       opcional: link da execução no GitHub Actions
     LINK_CORRECOES      opcional: link do pull request com as correções do mês
 
 Uso, da raiz do projeto:
@@ -42,11 +42,12 @@ def titulo() -> str:
     return re.search(r'title: "(.*)"', yml).group(1)
 
 
-def apontamentos() -> str | None:
+def apontamentos() -> list[str]:
     """A tabela que sobrou da verificação final (ou da primeira, se não houve correção).
 
     Lê a última tabela com a coluna "Problema" (Seção | Trecho | Problema): na verificação final,
-    as outras tabelas listam o que já foi corrigido. Devolve None quando ela só tem a linha "—".
+    as outras tabelas listam o que já foi corrigido. Devolve uma linha de texto simples por
+    apontamento ("Seção: problema"), ou lista vazia quando a tabela só tem a linha "—".
     """
     for nome in ("verificacao-final.md", "apontamentos.md"):
         arquivo = SAIDA / nome
@@ -61,28 +62,38 @@ def apontamentos() -> str | None:
                     atual = []
             pendentes = [t for t in tabelas if "Problema" in t[0] and "Situação" not in t[0]]
             if not pendentes:
-                return None
+                return []
             # cabeçalho e separador ficam de fora; linha só com "—" é tabela vazia
             corpo = [l for l in pendentes[-1][2:] if l.strip("| —-")]
-            return texto if corpo else None
-    return None
+            return [texto_simples(l) for l in corpo]
+    return []
+
+
+def texto_simples(linha: str) -> str:
+    """Linha da tabela (Seção | Trecho | Problema) como "Seção: problema", sem marcação."""
+    celulas = [c.strip() for c in linha.strip().strip("|").split("|")]
+    secao, problema = celulas[0], celulas[-1]
+    # só a primeira frase: o tipo e o fato; o detalhe fica no apontamentos.md da execução
+    problema = re.split(r"(?<=[^0-9])\. ", problema)[0].rstrip(".") + "."
+    return re.sub(r"[*`]", "", f"{secao}: {problema}")
+
+
+def primeiro_paragrafo(texto: str) -> str:
+    """O primeiro parágrafo da abertura, sem marcação."""
+    return re.sub(r"[*`#_]", "", texto.strip().split("\n\n")[0]).strip()
 
 
 def montar() -> EmailMessage:
     pdf = relatorio()
-    graficos = sorted((SAIDA / "graficos").rglob("*.png"))
-    abertura = (SAIDA / "abertura.md").read_text(encoding="utf-8").strip()
+    abertura = primeiro_paragrafo((SAIDA / "abertura.md").read_text(encoding="utf-8"))
     pendentes = apontamentos()
 
-    partes = [f"{titulo()}\n", abertura, "",
-              f"Em anexo: o relatório em PDF ({pdf.name}) e os {len(graficos)} gráficos."]
-    if os.environ.get("LINK_CORRECOES"):
-        partes.append(f"Correções de texto deste mês: {os.environ['LINK_CORRECOES']}")
-    if os.environ.get("LINK_EXECUCAO"):
-        partes.append(f"Execução: {os.environ['LINK_EXECUCAO']}")
+    partes = [titulo(), "", abertura, "", "O relatório completo está no PDF anexo."]
     if pendentes:
-        partes += ["", "-" * 60, "Atenção: o verificador deixou apontamentos que não foram corrigidos.",
-                   "", pendentes]
+        partes += ["", "Apontamentos do verificador que não foram corrigidos:"]
+        partes += [f"{i}. {p}" for i, p in enumerate(pendentes, 1)]
+    if os.environ.get("LINK_CORRECOES"):
+        partes += ["", f"Correções de texto para revisar: {os.environ['LINK_CORRECOES']}"]
     partes += ["", "Análise Macro"]
 
     msg = EmailMessage()
@@ -92,10 +103,6 @@ def montar() -> EmailMessage:
     msg["To"] = os.environ.get("EMAIL_DESTINO", "teste@exemplo.com")
     msg.set_content("\n".join(partes))
     msg.add_attachment(pdf.read_bytes(), maintype="application", subtype="pdf", filename=pdf.name)
-    for png in graficos:
-        # o nome leva a seção (inflacao, pnad, caged) para não repetir nomes entre seções
-        msg.add_attachment(png.read_bytes(), maintype="image", subtype="png",
-                           filename=f"{png.parent.name}-{png.name}")
     tamanho = len(msg.as_bytes()) / 1e6
     if tamanho > LIMITE_MB:
         raise SystemExit(f"e-mail com {tamanho:.1f} MB, acima do limite de {LIMITE_MB} MB do Gmail")
