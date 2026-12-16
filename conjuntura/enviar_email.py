@@ -45,15 +45,25 @@ def titulo() -> str:
 def apontamentos() -> str | None:
     """A tabela que sobrou da verificação final (ou da primeira, se não houve correção).
 
-    Devolve None quando a tabela não tem apontamentos: só a linha "—" ou "Nenhum apontamento".
+    Lê a última tabela com a coluna "Problema" (Seção | Trecho | Problema): na verificação final,
+    as outras tabelas listam o que já foi corrigido. Devolve None quando ela só tem a linha "—".
     """
     for nome in ("verificacao-final.md", "apontamentos.md"):
         arquivo = SAIDA / nome
         if arquivo.exists():
             texto = arquivo.read_text(encoding="utf-8").strip()
-            linhas = [l for l in texto.splitlines() if l.startswith("|")]
+            tabelas, atual = [], []
+            for linha in texto.splitlines() + [""]:
+                if linha.startswith("|"):
+                    atual.append(linha)
+                elif atual:
+                    tabelas.append(atual)
+                    atual = []
+            pendentes = [t for t in tabelas if "Problema" in t[0] and "Situação" not in t[0]]
+            if not pendentes:
+                return None
             # cabeçalho e separador ficam de fora; linha só com "—" é tabela vazia
-            corpo = [l for l in linhas[2:] if l.strip("| —-")]
+            corpo = [l for l in pendentes[-1][2:] if l.strip("| —-")]
             return texto if corpo else None
     return None
 
